@@ -12,6 +12,6 @@ Create `IEnumerable<object?[]>` returning type methods in your data source class
 
   - **Using `DynamicObjectArrayRowSource`**:
     - Use methods: `Add`, `AddReturns`, `AddThrows`
-   - After the last row added, return rows with `GetRows(null)` 
+    - After the last row added, return rows with `GetRows(null)` 
  
 [← Back](2.-Create-A-Dynamic-Data-Source-Class)  
