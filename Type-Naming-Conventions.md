@@ -31,4 +31,4 @@ The project uses consistent generic type parameter names with specific semantic 
 
 ---
 
-[← Previous](1.-Install-The-NuGet-Package) | [Next →](3.-Declare-The-Data-Source-In-Your-Test-Class)
+[← Previous](Architectural-Patterns) | [Next →](Four-Layer-Test-Data-Architecture)
