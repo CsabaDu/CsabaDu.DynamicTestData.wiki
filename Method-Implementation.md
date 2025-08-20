@@ -6,12 +6,12 @@ Create `IEnumerable<object?[]>` returning type methods in your data source class
 - set them dynamically row by row, and
 - add them to the data source using one of the following approaches:
 
-**Using `DynamicObjectArraySource`**:
-    - Use methods: `TestDataToParams`, `TestDataReturnsToParams`, `TestDataThrowsToParams`
-    - Add rows with `yield return`
+- **Using `DynamicObjectArraySource`**:
+   - Use methods: `TestDataToParams`, `TestDataReturnsToParams`, `TestDataThrowsToParams`
+   - Add rows with `yield return`
 
-**Using `DynamicObjectArrayRowSource`**:
-    - Use methods: `Add`, `AddReturns`, `AddThrows`
-    - After the last row added, return rows with `GetRows(null)` 
+- **Using `DynamicObjectArrayRowSource`**:
+   - Use methods: `Add`, `AddReturns`, `AddThrows`
+   - After the last row added, return rows with `GetRows(null)` 
 
 [← Back](2.-Create-A-Dynamic-Data-Source-Class)  
