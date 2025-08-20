@@ -5,8 +5,9 @@
 💼 Portable data sources  
 ⚙️ Test data conversion, management and provisioning  
 📖 Meaningful, literal display name  
-🧩 Modular design, abstractions and ready-to-use integrations
+🧩 Modular design, abstractions and ready-to-use integrations  
 
+---
 ## 📘 Documentation Index
 - 🚀 [**Quick Start Guide**](Quick-Start-Guide)  
 - 🌐 [**Project Ecosystem**](Project-Ecosystem)  
