@@ -1,3 +1,3 @@
-[← Quick Start Guide](Quick-Start-Guide) | [Architecture](Architecture) | [Types →](Types)
+[← Project Ecosystem](Project-Ecosystem) | [Architecture](Architecture) | [Types →](Types)
 
 ---
