@@ -3,8 +3,8 @@
 ---
 Create `IEnumerable<object?[]>` returning type methods in your data source classes to provide test data. Within these methods, 
 - declare variables for the test parameters, 
-  - set them dynamically row by row, and
-  - add them to the data source using one of the following approaches:
+- set them dynamically row by row, and
+- add them to the data source using one of the following approaches:
 
 **Using `DynamicObjectArraySource`**:
    - Use methods: `TestDataToParams`, `TestDataReturnsToParams`, `TestDataThrowsToParams`
