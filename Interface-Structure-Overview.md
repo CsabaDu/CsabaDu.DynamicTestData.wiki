@@ -77,3 +77,5 @@
 This structure ensures reusability (share `ITestData` across frameworks) and maintainability (clear interface segregation). 
 
 ---
+
+[← Previous](Self-Documenting-Test-Cases) | [Next →](Namespace-Dependency-Overview)
