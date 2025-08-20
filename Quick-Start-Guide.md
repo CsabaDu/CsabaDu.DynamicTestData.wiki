@@ -13,4 +13,4 @@ Run this command in the **NuGet Package Manager Console**:
 ```shell
 Install-Package CsabaDu.DynamicTestData
 ```
-[→ 2. Create a Dynamic Data Source Class](2.-Create-A-Dynamic-Data-Source-Class)
+[Next →](2.-Create-A-Dynamic-Data-Source-Class)
