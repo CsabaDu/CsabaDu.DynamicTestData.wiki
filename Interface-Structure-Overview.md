@@ -1,7 +1,7 @@
 [← Project Ecosystem](Project-Ecosystem) | [Architecture](Architecture) | [Types →](Types)
 
 ---
-[***Interface Visual Structure***](Interface-Structure-Diagram)
+[***Interface Visual Structure***](Interface-Visual-Structure)
 
 #### **Core Test Data Contracts (`TestDataTypes.Interfaces`)** 
 
