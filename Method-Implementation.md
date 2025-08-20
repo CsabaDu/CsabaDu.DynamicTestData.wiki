@@ -3,10 +3,10 @@ Create `IEnumerable<object?[]>` returning type methods in your data source class
   - set them dynamically row by row, and
   - add them to the data source using one of the following approaches:
 
-- **Using `DynamicObjectArraySource`**:
+**Using `DynamicObjectArraySource`**:
   - Use methods: `TestDataToParams`, `TestDataReturnsToParams`, `TestDataThrowsToParams`
   - Add rows with `yield return`
 
-- **Using `DynamicObjectArrayRowSource`**:
+**Using `DynamicObjectArrayRowSource`**:
   - Use methods: `Add`, `AddReturns`, `AddThrows`
   - After the last row added, return rows with `GetRows(null)` 
