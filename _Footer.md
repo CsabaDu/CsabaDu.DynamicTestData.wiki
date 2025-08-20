@@ -1,1 +1,1 @@
-[← Documentation Index](Home)
+[← Home](Home)
