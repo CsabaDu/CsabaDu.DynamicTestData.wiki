@@ -48,6 +48,7 @@
 
 - **`IDataStrategy`**: Configures data generation behavior (e.g., row members), implements `IEquatable<T>`.  
 
+---
 #### **Design Highlights**
 
 **Separation of Concerns** 
