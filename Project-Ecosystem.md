@@ -1,4 +1,4 @@
-[← Documentation Index](Home) | [Project Ecosystem →](Project-Ecosystem)
+[← Quick Start Guide](Quick-Start-Guide) | [Architecture →](Architecture)
 
 ---
 The `CsabaDu.DynamicTestData` framework extends across multiple specialized repositories, each tailored to integrate seamlessly with popular testing platforms. Below are the core and extension components: 
