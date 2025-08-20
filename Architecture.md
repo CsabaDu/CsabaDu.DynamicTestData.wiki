@@ -1,3 +1,6 @@
+[← Project Ecosystem](Project-Ecosystem) | [Types →](Types)
+
+---
 - [**Architectural Patterns**](Architectural-Patterns)  
 - [**Type Naming Conventions**](Type-Naming-Conventions)  
 - [**Four-Layer Test Data Architecture**](Four-Layer-Test-Data-Architecture)  
