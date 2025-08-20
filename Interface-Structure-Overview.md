@@ -1,6 +1,7 @@
 [← Project Ecosystem](Project-Ecosystem) | [Architecture](Architecture) | [Types →](Types)
 
 ---
+[***Interface Structure Diagram***](Interface-Structure-Diagram)
 
 #### **Core Test Data Contracts (`TestDataTypes.Interfaces`)** 
 
@@ -46,8 +47,6 @@
 #### **Data Strategy (`DataStrategyTypes.Interfaces`)** 
 
 - **`IDataStrategy`**: Configures data generation behavior (e.g., row members), implements `IEquatable<T>`.  
-
-[*Interface Structure Diagram*](Interface-Structure-Diagram)
 
 #### **Design Highlights**
 
