@@ -47,7 +47,7 @@
 
 - **`IDataStrategy`**: Configures data generation behavior (e.g., row members), implements `IEquatable<T>`.  
 
-![InterfaceStructureOverview](https://raw.githubusercontent.com/CsabaDu/CsabaDu.DynamicTestData/refs/heads/master/_Images/ClassDiagrams_v2/v2_Interfaces_all.png) 
+[*Interface Structure Diagram*](Interface-Structure-Diagram)
 
 #### **Design Highlights**
 
