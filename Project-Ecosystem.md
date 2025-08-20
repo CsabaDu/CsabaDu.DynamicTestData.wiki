@@ -1,3 +1,17 @@
 [← Documentation Index](Home) | [Project Ecosystem →](Project-Ecosystem)
 
 ---
+The `CsabaDu.DynamicTestData` framework extends across multiple specialized repositories, each tailored to integrate seamlessly with popular testing platforms. Below are the core and extension components: 
+
+- [Core Framework](https://github.com/CsabaDu/CsabaDu.DynamicTestData)
+- [NUnit Extension](https://github.com/CsabaDu/CsabaDu.DynamicTestData.NUnit)
+- [xUnit Extension](https://github.com/CsabaDu/CsabaDu.DynamicTestData.xUnit)
+- [xUnit.v3 Extension](https://github.com/CsabaDu/CsabaDu.DynamicTestData.xUnit.v3)
+
+Practical examples demonstrating framework capabilities across different testing scenarios: 
+
+- [Sample Code Library](https://github.com/CsabaDu/CsabaDu.DynamicTestData.SampleCodes)  
+
+*(These sample codes showcase the framework's versatility and ease of use, providing a solid foundation for dynamic test data generation across various test frameworks, with and without framework-specific extensions.)*
+
+---
