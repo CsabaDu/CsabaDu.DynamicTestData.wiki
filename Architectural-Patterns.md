@@ -37,3 +37,6 @@ These patterns work together to:
 - **Preserve state** (Memento)  
 - **Optimize memory** (Flyweight)
 
+---
+
+[Next →](Type-Naming-Conventions)
