@@ -2,9 +2,9 @@
 
 ---
 This project is designed to **automatically generate human-readable descriptive test name** for each test case by combining  
-  1. **decriptive test scenarios** (`ITestData.Definition` property value), 
-  2. **selected test-data-type** (`TestData<>`/`TestDataReturns<>`/`TestDataThrows<>`) specific result mode (e.g., *"returns"*, *"throws"*), and 
-  3. **primary test parameter** (`ITestData<TResult>.Expected` property's string representation).  
+  **1. decriptive test scenarios** (`ITestData.Definition` property value), 
+  **2. selected test-data-type** (`TestData<>`/`TestDataReturns<>`/`TestDataThrows<>`) specific result mode (e.g., *"returns"*, *"throws"*), and 
+  **3. primary test parameter** (`ITestData<TResult>.Expected` property's string representation).  
 
 - **First-Class Concern**: Not just a utility feature, but a core design goal to make tests:  
   - Self-validating (names match intent)  
