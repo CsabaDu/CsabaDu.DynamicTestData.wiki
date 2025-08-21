@@ -6,10 +6,15 @@ Nevertheless, **CsabaDu.DynamicTestData** offers a **temporary overriding option
 
 There are two mechanisms for this:
 
-- **When extending `DynamicObjectArraySource`**:  
+- **When extending the base`DynamicDataSource`** or its non-generic derivatives:  
   Use the base class method `WithOptionalDataStrategy<T>([NotNull] Func<T>, string, ArgsCode?, PropsCode?)` to override the strategy temporarily for a specific test data row.
 
-- **When extending any derivative of `DynamicDataRowSource<TRow>`**:  
+- **When extending any derivative of `DynamicDataRowSource`**:  
   Use the `IRow<TRow>.GetRow(ArgsCode?)` or `IRow<TRow>.GetRow(ArgsCode?, PropsCode?)` method to retrieve a test data row formatted according to the specified strategy.
 
 These mechanisms allow developers to override the default behavior without modifying the global configuration of the data source.
+
+---
+
+
+---
