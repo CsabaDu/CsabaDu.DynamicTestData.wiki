@@ -2,9 +2,9 @@
 
 ---
 
-* ### [**Statics**](#statics)  
-* ### [**DataStrategyTypes**](#datastrategytypes)  
-* ### [**TestDataTypes**](#testdatatypes)  
-* ### [**TestDataRows**](#testdatarows)  
-* ### [**DataRowHolders**](#datarowholders)  
-* ### [**DynamicDataSources**](#dynamicdatasources)  
+* ### [**Statics**](Statics)  
+* ### [**DataStrategyTypes**](Datastrategytypes)  
+* ### [**TestDataTypes**](Testdatatypes)  
+* ### [**TestDataRows**](Testdatarows)  
+* ### [**DataRowHolders**](Datarowholders)  
+* ### [**DynamicDataSources**](Dynamicdatasources)  
