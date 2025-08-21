@@ -27,13 +27,13 @@
 
 ---
 #### **`Extensions` Static Class**
-- **Purpose**: Provides extension methods for adding elements to object arrays and validating `ArgsCode` and `PropsCode` enum parameters.
-- **Methods**: 
-- *`object?[]` extension* 
-  - **`object?[] Add<T>(this object?[], ArgsCode, T?)`**: Conditionally adds a parameter to an arguments array based on the specified `ArgsCode`: 
-    - For `ArgsCode.Instance`: Returns the original array reference without modification.
-    - For `ArgsCode.Properties`: Creates and returns a new array instance, with the specified parameter added.
-- *`ArgsCode` extensions* 
+- **Purpose**: Provides extension methods for adding elements to object arrays and validating `ArgsCode` and `PropsCode` enum parameters.  
+- **Methods**:  
+- *`object?[]` extension*  
+  - **`object?[] Add<T>(this object?[], ArgsCode, T?)`**: Conditionally adds a parameter to an arguments array based on the specified `ArgsCode`:  
+    - For `ArgsCode.Instance`: Returns the original array reference without modification.  
+    - For `ArgsCode.Properties`: Creates and returns a new array instance, with the specified parameter added.  
+- *`ArgsCode` extensions*  
   - **`ArgsCode Defined(this ArgsCode, string)`**: Validates that the `ArgsCode` value is defined in the enumeration. This is typically used to ensure valid strategy configuration in `IDataStrategy`. 
   - **`InvalidEnumArgumentException GetInvalidEnumArgumentException(this ArgsCode, string)`**: Creates a standardized invalid enumeration exception for `ArgsCode` values. Used throughout the test data framework to maintain consistent error reporting. 
 - *`PropsCode` extensions* 
