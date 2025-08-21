@@ -9,4 +9,4 @@ Install-Package CsabaDu.DynamicTestData
 
 ---
 
-[Next →](2.-Create-A-Dynamic-Data-Source-Class)
+[Next →](Create-A-Dynamic-Data-Source-Class)
