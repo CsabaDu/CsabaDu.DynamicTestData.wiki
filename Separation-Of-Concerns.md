@@ -8,4 +8,4 @@
 
 ---
 
-[← Previous](Framework-Portability-By-Design) | [Back](Architectural-Principles-Realized) | [Next →](Fail-Fast-&-Explicit-Validation)
+[← Previous](SOLID-Principles) | [Back](Architectural-Principles-Realized) | [Next →](Immutability-&-Thread-Safety-By-Design)
