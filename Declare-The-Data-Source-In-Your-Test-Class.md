@@ -45,4 +45,4 @@ public MyTestClass
 
 ---
 
-[← Previous](2.-Create-A-Dynamic-Data-Source-Class) | [Next →](4.-Prepare-Test-Methods-And-Run-Tests)
+[← Previous](Create-A-Dynamic-Data-Source-Class) | [Next →](Prepare-Test-Methods-And-Run-Tests)
