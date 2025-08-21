@@ -1,8 +1,8 @@
 [← Quick Start Guide](Quick-Start-Guide) | [Architecture](Architecture) | [Types →](Types)
 
+---
 [***Interface Visual Structure***](Interface-Visual-Structure)
 
----
 #### **Core Test Data Contracts (`TestDataTypes.Interfaces`)** 
 
 **Base Contracts**
