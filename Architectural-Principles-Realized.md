@@ -7,15 +7,15 @@ This project is meticulously designed to adhere to and exemplify the following f
 * #### [**Framework Portability by Design**](Framework-Portability-by-Design)
 * #### [**High Maintainability Index**](High-Maintainability-Index)
 * #### [**SOLID Principles**](SOLID-Principles)
-* #### [**Separation of Concerns**](Separation-Of-Concerns)
-* #### [**Type Safety & Null Safety by Design**](Type-Safety-&-Null-Safety-By-Design)
-* #### [**Immutability & Thread Safety by Design**](Immutability-&-Thread-Safety-By-Design)
+* #### [**Separation of Concerns**](Separation-of-Concerns)
+* #### [**Type Safety & Null Safety by Design**](Type-Safety-&-Null-Safety-by-Design)
+* #### [**Immutability & Thread Safety by Design**](Immutability-&-Thread-Safety-by-Design)
 * #### [**Fail Fast & Explicit Validation**](Fail-Fast-&-Explicit-Validation)
 * #### [**Performance Awareness**](Performance-Awareness)
 
 ---
 
-The architecture achieves these goals while remaining lightweight and focused on its core mission: **type-safe, thread-safe, flexible dynymic test data generation** that supports both simple and complex data-driven testing scenarios: 
+The architecture achieves these goals while remaining lightweight and focused on its core mission: **type-safe, thread-safe, flexible dynamic test data generation** that supports both simple and complex data-driven testing scenarios: 
 
 - **Support dynamic test data generation** (with flexible row and strategy management)
 - **Maintain thread safety** (through immutability and `AsyncLocal<T>`)
