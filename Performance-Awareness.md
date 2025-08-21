@@ -4,4 +4,4 @@
 
 ---
 
-[← Previous](Fail-Fast-&-Explicit-Validation) | [Back](Architectural-Principles-Realized) | [Next →](High-Maintainability-Index)
+[← Previous](Fail-Fast-&-Explicit-Validation) | [Back](Architectural-Principles-Realized)
