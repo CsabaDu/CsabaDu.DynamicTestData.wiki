@@ -17,6 +17,7 @@ Arrows denote dependencies, emphasizing a clean separation of concerns and modul
 - **DataRowHolders**: Abstract classes and factories to provide `ITestDataRow` instances for consumption by classes inherit `IDynamicDataRowSource`.
 - **DynamicDataSources**: Abstract classes for dynamic test data generation, and  bridges DataRowHolders with test frameworks by supplying various types of test data and test data rows.  
 
+---
 #### **Design Principles** 
 
 - **Dependency Inversion** (interfaces drive dependencies)
