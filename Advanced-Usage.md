@@ -6,7 +6,7 @@ While **CsabaDu.DynamicTestData** offers intuitive, ready-to-use components for 
 - **Intuitive sample implementations**
 - **Flexible abstractions** that support custom types, reusable data holders, and framework-specific enhancements
 
-
+---
 This section presents native code examples that demonstrate advanced usage patterns-**without relying on any external dependencies** (besides the target test framework itself). These examples are designed to help you understand and apply the core concepts directly, using only the built-in capabilities of the framework. 
 
 In this section, we will focus on the following core advanced topics:
