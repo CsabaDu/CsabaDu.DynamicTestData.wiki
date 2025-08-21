@@ -32,7 +32,7 @@
 ---
 #### **`INamedTestDataRow<TRow>`**
  - **Purpose**: Represents a named test data row that provides conversion capabilities with test method context. Extends `ITestDataRow<TRow>` to include test method naming support.
- - **Methods**: 
+ - **Method**: 
      - **`TRow Convert(IDataStrategy, string?)`**: Converts the test data row to the target type with additional naming context.
 
 ---
