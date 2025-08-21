@@ -8,10 +8,11 @@
 🧩 Modular design, abstractions and ready-to-use integrations  
 
 ---
-## 📘 Documentation Index
-- 🚀 [**Quick Start Guide**](Quick-Start-Guide)  
-- 🌐 [**Project Ecosystem**](Project-Ecosystem)  
-- 📐 [**Architecture**](Architecture)  
-- 🔍 [**Types**](Types)  
-- 📚 [**Sample Codes**](Sample-Codes)  
+📘 **Documentation Index**
+---
+## 🚀 [**Quick Start Guide**](Quick-Start-Guide)  
+## 🌐 [**Project Ecosystem**](Project-Ecosystem)  
+## 📐 [**Architecture**](Architecture)  
+## 🔍 [**Types**](Types)  
+## 📚 [**Sample Codes**](Sample-Codes)  
 
