@@ -3,8 +3,8 @@
 ---
 
 * ### [**Statics**](Statics)  
-* ### [**DataStrategyTypes**](DataStrategyTypes)  
 * ### [**TestDataTypes**](TestDataTypes)  
+* ### [**DataStrategyTypes**](DataStrategyTypes)  
 * ### [**TestDataRows**](TestDataRows)  
 * ### [**DataRowHolders**](DataRowHolders)  
 * ### [**DynamicDataSources**](DynamicDataSources)  
