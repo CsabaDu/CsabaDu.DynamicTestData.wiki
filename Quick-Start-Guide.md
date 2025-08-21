@@ -1,4 +1,4 @@
-[← Documentation Index](Home) | [Project Ecosystem →](Project-Ecosystem)
+[Project Ecosystem →](Project-Ecosystem)
 
 ---
 Integrate **CsabaDu.DynamicTestData** into your test project in four simple steps:  
