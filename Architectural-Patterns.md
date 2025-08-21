@@ -1,6 +1,5 @@
 [← Quick Start Guide](Quick-Start-Guide) | [Architecture](Architecture) | [Types →](Types)
 
----
 This project leverages five core design patterns to enable flexible test data generation:  
 
 ---
