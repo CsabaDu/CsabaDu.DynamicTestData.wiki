@@ -18,4 +18,4 @@
 
 ---
 
-[← Previous](Zero External Dependencies**](Zero-External-Dependencies) | [Back](Architectural-Principles-Realized) | [Next →](Immutability-&-Thread-Safety-By-Design)
+[← Previous](Zero-External-Dependencies) | [Back](Architectural-Principles-Realized) | [Next →](Immutability-&-Thread-Safety-By-Design)
