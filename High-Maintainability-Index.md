@@ -6,4 +6,4 @@ The high Maintainability Index (scores from **87 to 100**) reflects clean, reada
 
 ---
 
-[← Previous](Zero-External-Dependencies) | [Back](Architectural-Principles-Realized) | [Next →](SOLID-Principles)
+[← Previous](Framework-Portability-By-Design) | [Back](Architectural-Principles-Realized) | [Next →](SOLID-Principles)
