@@ -15,19 +15,19 @@ This project leverages five core design patterns to enable flexible test data ge
    - *Benefit*: Simplifies complex test scenario management  
 
 ---
-####**3. Specialized Abstract Factory Pattern**  
+#### **3. Specialized Abstract Factory Pattern**  
    - *Implementation*: `ITestDataRowFactory<TRow, TTestData>` implementation in `DataRowHolder<TRow, TTestData>` derived classes 
    - *Purpose*: Creates consistent test data structures while hiding instantiation details  
    - *Benefit*: Enforces type safety across `DynamicDataSource` derived classes  
 
 ---
-####**4. Memento Pattern**  
+#### **4. Memento Pattern**  
    - *Implementation*: `DataStrategyMemento` in `DynamicDataSource`  
    - *Purpose*: Temporarily override strategies with automatic rollback  
    - *Benefit*: Ensures thread-safe, side-effect-free spot strategy customization  
 
 ---
-####**5. Flyweight Pattern**  
+#### **5. Flyweight Pattern**  
    - *Implementation*: Immutable `DataStrategy` record with static readonly default instances  
    - *Purpose*: Minimize memory usage by reusing shared strategy instances across test executions  
    - *Benefit*: Eliminates redundant allocations while maintaining thread safety through intrinsic immutability  
