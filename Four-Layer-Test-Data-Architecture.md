@@ -3,21 +3,25 @@
 ---
 The test data types follow a four-layer inheritance structure:  
 
+---
 #### **1. Base Layer (Core)**  
    Each concrete test data instance of all test data types can be accessed through the **base non-generic `ITestData` interface**.  
 
 ![v2_TestDataTypes](https://raw.githubusercontent.com/CsabaDu/CsabaDu.DynamicTestData/refs/heads/master/_Images/CsabaDu_DynamicTestData_TestData_Core.svg)  
 
+---
 #### **2. Vertical Inheritance (Depth)**  
    Each type extends its predecessor with one additional type parameter.  
 
 ![v2_TestDataTypes](https://raw.githubusercontent.com/CsabaDu/CsabaDu.DynamicTestData/refs/heads/master/_Images/CsabaDu_DynamicTestData_TestData_Depth.svg)  
 
+---
 #### **3. Horizontal Specialization (Breadth)**  
    Each concrete variant implements its corresponding generic `ITestData<TResult, T1, ..., T9>` interface.  
 
 ![v2_TestDataTypes](https://raw.githubusercontent.com/CsabaDu/CsabaDu.DynamicTestData/refs/heads/master/_Images/CsabaDu_DynamicTestData_TestData_Breadth.svg)  
 
+---
 #### **4. Specialization Markers (Pattern Matchable)**  
    Only specialized test data types implement `IExpected` interface and a derived marker interface for specific test case expectations:  
    - `ITestDataReturns` for test cases expecting a return value  
@@ -27,7 +31,6 @@ The test data types follow a four-layer inheritance structure:
 
 The specialized test data types can be accessed through the `IExpected` interface, and through the inherited corresponding `ITestDataReturns` and `ITestDataThrows` marker interfaces. This enables pattern matching.  
 
----
 Type Discrimination Flow:  
 
 ![v2_TestDataTypes](https://raw.githubusercontent.com/CsabaDu/CsabaDu.DynamicTestData/refs/heads/master/_Images/CsabaDu_DynamicTestData_TestData_Choice.svg)  
