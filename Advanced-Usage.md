@@ -11,8 +11,7 @@ This section presents native code examples that demonstrate advanced usage patte
 
 In this section, we will focus on the following core advanced topics:  
 
----
-* #### **Temporary `DataStrategy` Overriding**  
-* #### **Generate Custom Display Name When Using `Argscode.Properties`**  
+* #### [**Temporary `DataStrategy` Overriding**](Temporary-DataStrategy-Overriding)  
+* #### [**Generate Custom Display Name when Using `Argscode.Properties`**](Generate-Custom-Display-Name-when-Using-Argscode.Properties)  
 
 ---
