@@ -11,6 +11,7 @@ The project uses consistent generic type parameter names with specific semantic 
 | **`TTestData`** | `where TTestData : notnull, ITestData` | `ITestDataRow` and `IDataRowHolder` implementations, `DynamicDataRowSource` derivates | Concrete immutable implementations of `ITestData` |
 | **`TRow`** | *(none)* | `ITestDataRow` and `IDataRowHolder` implementations, `DynamicDataRowSource` derivates  | Types convertible to executable test data rows |  
 
+---
 **Key characteristics**:  
 - **`TStruct`** is exclusively used for value return type scenarios  
 - **`TException`** appears only in exception testing contexts  
@@ -21,6 +22,7 @@ The project uses consistent generic type parameter names with specific semantic 
 
 > **Implementation Note**: In concrete implementations, `TTestData` is always paired with `TRow` as correlated generic type parameters, where `TTestData` represents the input test case and `TRow` represents its executable output form.  
 
+---
 **This convention ensures**:  
 - Immediate recognition of test intent through type names  
 - Compile-time safety for value/exception scenarios  
