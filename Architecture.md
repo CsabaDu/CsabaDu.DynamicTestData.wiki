@@ -8,4 +8,4 @@
 * ### [**Interface Structure Overview**](Interface-Structure-Overview)  
 * ### [**Namespace Dependency Overview**](Namespace-Dependency-Overview)  
 * ### [**Architectural Principles Realized**](Architectural-Principles-Realized) 
-* ### [**Extensibility & Ready-to-Use Implementations**](Extensibility-&-Ready-To-Use-Implementations)  
+* ### [**Extensibility & Ready-to-Use Implementations**](Extensibility-&-Ready-to-Use-Implementations)  
