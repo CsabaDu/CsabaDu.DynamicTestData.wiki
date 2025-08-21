@@ -87,4 +87,4 @@ public class MyTestDataRowSource(ArgsCode argsCode, PropsCode propsCode)
 
 ---
 
-[← Previous](1.-Install-The-NuGet-Package) | [Next →](3.-Declare-The-Data-Source-In-Your-Test-Class)
+[← Previous](Install-The-NuGet-Package) | [Next →](Declare-The-Data-Source-In-Your-Test-Class)
