@@ -10,14 +10,14 @@
 [Statics Class Diagrams](Statics-Class-Diagrams)  
 
 ---
-**`ArgsCode` Enum**:
+#### **`ArgsCode` Enum**:
 - **Purpose**: Specifies whether the test data object array contains the `ITestData` instance itself or just its properties. This code determines how test data will be processed by the `IDataStrategy`.
 - **Values**:
   - **`Instance`**: Indicates that the test data object array contains the complete `ITestData` instance. When this code is used, the `PropsCode` values are ignored.
   - **`Properties`**: Indicates that the test data object array contains only specific properties of the `ITestData` instance. Which properties are included is determined by the `PropsCode` value.
 
 ---
-**`PropsCode` Enum**:
+#### **`PropsCode` Enum**:
 - **Purpose**: Specifies which properties of an `ITestData` instance should be included in the test data object array when `ArgsCode.Properties` is used. This works in conjunction with `IDataStrategy`.
 - **Values**:
   - **`TestCaseName`**: Includes all properties of the `ITestData` instance in the test data object array, including the `TestCaseName` property. This is the most comprehensive inclusion option. *(Designed for using in MSTest framework, in combination with the `GetDisplayName` method of `DynamicDataAttribute`.)*
@@ -26,7 +26,7 @@
   - **`Throws`**: Includes the `Expected` property only if the `ITestData` instance implements `ITestDataThrows`. Otherwise, the `Expected` property is excluded.
 
 ---
-**`Extensions` Static Class**
+#### **`Extensions` Static Class**
 - **Purpose**: Provides extension methods for adding elements to object arrays and validating `ArgsCode` and `PropsCode` enum parameters.
 - **Methods**: 
 - *`object?[]` extension* 
@@ -42,4 +42,5 @@
 
 ---
 
+[Next →](TestDataTypes)
 
