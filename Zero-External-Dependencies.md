@@ -10,3 +10,4 @@ The only "dependency" is the .NET runtime itself - by design. This design choice
 
 ---
 
+[Back](Architectural-Principles-Realized) | [Next →](SOLID-Principles)
