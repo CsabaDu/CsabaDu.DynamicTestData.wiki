@@ -3,4 +3,4 @@
 
 ---
 
-[← Previous](Framework-Portability-By-Design) | [Back](Architectural-Principles-Realized) | [Next →](Performance-Awareness)
+[← Previous](Immutability-&-Thread-Safety-By-Design) | [Back](Architectural-Principles-Realized) | [Next →](Performance-Awareness)
