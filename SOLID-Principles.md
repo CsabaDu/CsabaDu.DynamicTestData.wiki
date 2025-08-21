@@ -18,4 +18,4 @@
 
 ---
 
-[← Previous](Zero-External-Dependencies) | [Back](Architectural-Principles-Realized) | [Next →](Immutability-&-Thread-Safety-By-Design)
+[← Previous](High-Maintainability-Index) | [Back](Architectural-Principles-Realized) | [Next →](Separation-Of-Concerns)
