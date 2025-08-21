@@ -4,7 +4,8 @@ The following sample code demonstrates how to use:
 - for testing in *MSTest*,
 - using `ArgsCode.Instance`.
 
-***DynamicObjectArraySource** child class*: 
+***DynamicObjectArraySource** child class*:  
+
 ```csharp
 namespace CsabaDu.DynamicTestData.SampleCodes.DynamicDataSources;
 
@@ -42,7 +43,8 @@ public class BirthDayDynamicObjectArraySource(ArgsCode argsCode, PropsCode props
 }
 ```
 
-***MSTest** test class*: 
+***MSTest** test class*:  
+
 ```csharp
 using CsabaDu.DynamicTestData.TestDataTypes;
 
