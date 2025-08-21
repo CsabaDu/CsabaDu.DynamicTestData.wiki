@@ -4,7 +4,6 @@
 
 The architecture enables framework-specific extensions by design. Production-ready implementations available:
 
----
 #### **NUnit**
 - Source Code: [CsabaDu.DynamicTestData.NUnit](https://github.com/CsabaDu/CsabaDu.DynamicTestData.NUnit)
 - Purpose: Supports and extends `TestCaseData`
