@@ -1,4 +1,4 @@
-[Project Ecosystem →](Project-Ecosystem)
+[Architecture →](Architecture)
 
 ---
 Integrate **CsabaDu.DynamicTestData** into your test project in four simple steps:  
