@@ -14,7 +14,7 @@
 #### 
 
 ---
-**DataStrategyTypes.Interfaces Namespace**
+**DataStrategyTypes Namespace**
 ---
 (Interfaces)  
 
