@@ -1,4 +1,4 @@
-[← Project Ecosystem](Project-Ecosystem) | [Types →](Types)
+[← Quick Start Guide](Quick-Start-Guide) | [Types →](Types)
 
 ---
 * ### [**Architectural Patterns**](Architectural-Patterns)  
