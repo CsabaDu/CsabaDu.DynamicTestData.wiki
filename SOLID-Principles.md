@@ -15,3 +15,7 @@
 
 - **Dependency Inversion**  
   High-level modules depend on abstractions (`IDataStrategy`), not concrete implementations  
+
+---
+
+[← Previous](Project-Ecosystem) | [Back](Architecture) | [Next →](Types)
