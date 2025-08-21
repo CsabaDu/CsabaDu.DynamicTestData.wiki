@@ -16,6 +16,7 @@
  - **Methods**:
    - **`string GetTestCaseName()`**: Generates a complete, descriptive name for the test case suitable for display in test runners.
 
+---
 #### **`ITestData`**
  - **Purpose**: Core interface representing test data with basic test case functionality. Extends `INamedTestCase` to provide a unique name for the test case.
  - **Property**:
@@ -24,31 +25,38 @@
    - **`object?[] ToArgs(ArgsCode)`**: Converts the test case to an array of arguments based on the specified `ArgsCode` parameter.
    - **`object?[] ToParams(ArgsCode, PropsCode)`**: Converts the test case to parameters with precise control over included elements.
 
+---
 #### **`ITestData<out TResult>`**
  - **Purpose**: Represents a generic test data interface that extends `ITestData` with the generic type of the expected non-nullable result of the test case.
  - **Properties**:
    - **`string TestCaseName`**: Gets the complete display name of the test case.
    - **`TResult Expected`**: Gets the expected result of the test case.
 
+---
 #### **`ITestData<out TResult, out T1, out T2, ..., out T9>`**
  - **Purpose**: Represent generic test data interfaces that extend `ITestData<TResult>` with 1-9 typed test parameters.
  - **Properties**:
    - **`T1? Arg1`, `T2? Arg2`, ..., `T9? Arg9`**: Get the respective typed arguments of the test case.
-   
+
+---
 #### **`IExpected`**
  - **Purpose**: Represents a base interface for test data that has a primary test parameter for test case result.
  - **Methods**:
    - **`object GetExpected()`**: Returns the expected value of the test case.
 
+---
 #### **`ITestDataReturns`**
  - **Purpose**: Marker interface for test cases validating method return values. Inherits from `IExpected` and marks test data designed to return a value. 
- 
+
+---
 #### **`ITestDataReturns<out TStruct>`**
  - **Purpose**: A generic interface that inherits from `ITestDataReturns`, for test cases expecting specific non-nullable value type returns.
 
+---
 #### **`ITestDataThrows`**
  - **Purpose**: Marker interface for test cases validating method return values. Inherits from `IExpected` and marks test data designed to throw an exception.
-  
+
+---
 #### **`ITestDataThrows<out TException>`**
  - **Purpose**: A generic interface that inherits from `ITestDataThrows`, for test cases expecting specific `Exception` throws.
 
@@ -76,6 +84,7 @@
    - **`override sealed string ToString()`**: Overrides and seals the `ToString()` method to return the value of `GetTestCaseName()` method.
    - **`abstract string GetTestCaseName()`**: Gets the unique name identifying this test case..
 
+---
 #### **`TestData<T1>` Record**
  - **Purpose**: Represents a concrete record for general purpose test cases with one strongly-typed argument. Inherits from `TestData` and implements `ITestData<string, T1>`.
  - **Constructor**:
@@ -88,6 +97,7 @@
    - **`override sealed string GetTestCaseName()`**: Returns the value of the `TestCaseName` property.
    - **`override object?[] ToArgs(ArgsCode)`**: Overrides the base method to add the respective arguments to the array.
 
+---
 #### **`TestData<T1, T2, T3, ..., T9>` Records**
  - **Purpose**: Represent concrete records for general purpose test cases with two to nine strongly-typed arguments.
  - **Constructor**:
@@ -97,6 +107,7 @@
  - **Method**:
    - **`override object?[] ToArgs(ArgsCode)`**: Overrides the base method to add the respective arguments to the array.
 
+---
 #### **`TestDataReturns<TStruct>` Abstract Record**
  - **Purpose**: Abstract base record for test data that expects a non-nullable `ValueType` return result.
  - **Constructor**:
@@ -109,6 +120,7 @@
    - **`object GetExpected()`**: Returns the value of the `Expected` property as `object`.
    - **`override sealed string GetTestCaseName()`**: Returns the value of the `TestCaseName` property.
 
+---
 #### **`TestDataReturns<TStruct, T1, T2, ..., T9>` Records**
  - **Purpose**: Represent concrete records for test data that returns a non-nullable `ValueType` with one to nine additional strongly-typed arguments.
  - **Constructor**:
@@ -118,6 +130,7 @@
  - **Method**:
    - **`override object?[] ToArgs(ArgsCode)`**: Overrides the base method to add the respective arguments to the array.
 
+---
 #### **`TestDataThrows<TException>` Abstract Record**
  - **Purpose**: Represents an abstract base record for test data that expects `Exception` throwing behavior.
  - **Constructor**:
@@ -129,6 +142,7 @@
    - **`object GetExpected()`**: Returns the value of the `Expected` property as `object`.
    - **`override sealed string GetTestCaseName()`**: Returns the value of the `TestCaseName` property.
 
+---
 #### **`TestDataThrows<TException, T1, T2, ..., T9>` Records**
  - **Purpose**: Represent concrete records for test data that throws `Exception` with one to nine additional arguments.
  - **Constructor**:
@@ -138,6 +152,7 @@
  - **Method**:
    - **`override object?[] ToArgs(ArgsCode)`**: Overrides the base method to add the respective arguments to the array.
 
+---
 #### **`TestDataFactory` Static Class**
  - **Purpose**: Provides static methods to create `ITestData` instances.
  - **Methods**:
