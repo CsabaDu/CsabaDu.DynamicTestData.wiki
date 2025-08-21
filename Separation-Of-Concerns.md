@@ -8,4 +8,4 @@
 
 ---
 
-[← Previous](SOLID-Principles) | [Back](Architectural-Principles-Realized) | [Next →](Immutability-&-Thread-Safety-By-Design)
+[← Previous](SOLID-Principles) | [Back](Architectural-Principles-Realized) | [Next →](Type-Safety-&-Null-Safety-By-Design)
