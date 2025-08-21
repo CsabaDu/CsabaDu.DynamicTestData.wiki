@@ -7,14 +7,14 @@ Nevertheless, **CsabaDu.DynamicTestData** offers a **temporary overriding option
 There are two mechanisms for this:
 
 ---
-[**`DynamicObjectArraySource` Overriding in _NUnit_**](DynamicObjectArraySource-Overriding-in-NUnit)  
+[**`DynamicObjectArraySource` DataStrategy Overriding**](DynamicObjectArraySource-DataStrategy-Overriding)  
 ---
 * **When extending the base`DynamicDataSource` or its non-generic derivatives**:  
 
   Use the base class method **`WithOptionalDataStrategy<T>([NotNull] Func<T>, string, ArgsCode?, PropsCode?)`** to override the strategy temporarily for a specific test data row.
 
 
-[**`DynamicObjectArrayRowSource` Overriding in _xUnit_**](DynamicObjectArrayRowSource-Overriding-in-xUnit)  
+[**`DynamicObjectArrayRowSource` DataStrategy Overriding**](DynamicObjectArrayRowSource-DataStrategy-Overriding)  
 ---
 * **When extending any derivative of `DynamicDataRowSource`**:  
 
