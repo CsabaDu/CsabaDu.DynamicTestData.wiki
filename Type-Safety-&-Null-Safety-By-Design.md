@@ -4,4 +4,4 @@
 
 ---
 
-[← Previous](Immutability-&-Thread-Safety-By-Design) | [Back](Architectural-Principles-Realized) | [Next →](Framework-Portability-By-Design)
+[← Previous](Separation-Of-Concerns) | [Back](Architectural-Principles-Realized) | [Next →](Immutability-&-Thread-Safety-By-Design)
