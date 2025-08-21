@@ -1,4 +1,4 @@
-[← Project Ecosystem](Project-Ecosystem) | [Architecture](Architecture) | [Types →](Types)
+[← Quick Start Guide](Quick-Start-Guide) | [Architecture](Architecture) | [Types →](Types)
 
 ---
 The project uses consistent generic type parameter names with specific semantic meaning: 
