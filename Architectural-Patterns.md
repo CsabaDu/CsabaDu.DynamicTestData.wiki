@@ -3,6 +3,7 @@
 ---
 This project leverages five core design patterns to enable flexible test data generation:  
 
+---
 #### **1. Strategy Pattern**  
    - *Implementation*: `IDataStrategy` with `ArgsCode`/`PropsCode`  
    - *Purpose*: Decouples data processing rules (e.g., argument validation, property inclusion) from test generation logic and allows `DynamicDataSource` to control test data row generation as strategy provider 
