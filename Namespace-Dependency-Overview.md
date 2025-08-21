@@ -8,7 +8,7 @@ This diagram illustrates the namespace dependencies and architectural hierarchy.
 Arrows denote dependencies, emphasizing a clean separation of concerns and modular design for test data generation and management, enforcing modularity and test-framework-agnostic extensibility.  
 
 ---
-### **Key Highlights** 
+#### **Key Highlights** 
 
 - **Statics**: Core enums (`ArgsCode`, `PropsCode`) and extensions.
 - **TestDataTypes**: Interfaces (`ITestData`, `ITestDataReturns`, `ITestDataThrows`) paired with immutable record implementations.
@@ -17,7 +17,7 @@ Arrows denote dependencies, emphasizing a clean separation of concerns and modul
 - **DataRowHolders**: Abstract classes and factories to provide `ITestDataRow` instances for consumption by classes inherit `IDynamicDataRowSource`.
 - **DynamicDataSources**: Abstract classes for dynamic test data generation, and  bridges DataRowHolders with test frameworks by supplying various types of test data and test data rows.  
 
-### **Design Principles** 
+#### **Design Principles** 
 
 - **Dependency Inversion** (interfaces drive dependencies)
 - **Modularity** (clear separation between contracts and implementations)
@@ -26,4 +26,4 @@ Arrows denote dependencies, emphasizing a clean separation of concerns and modul
 
 ---
 
-[← Previous](Interface-Structure-Overview) | [Next →](Interface-Structure-Overview)
+[← Previous](Interface-Structure-Overview) | [Next →](Architectural-Principles-Realized)
