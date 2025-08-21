@@ -1,4 +1,4 @@
-[← Architecture](Architecture) | [Sample Codes →](Sample-Codes)
+[← Architecture](Architecture) | [Project Ecosystem →](Project-Ecosystem)
 
 ---
 
