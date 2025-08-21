@@ -4,12 +4,12 @@
 This project is meticulously designed to adhere to and exemplify the following foundational architectural principles (with examples):
 
 * #### [**Zero External Dependencies**](Zero-External-Dependencies)
+* #### [**Framework Portability by Design**](Framework-Portability-By-Design)
 * #### [**High Maintainability Index**](High-Maintainability-Index)
 * #### [**SOLID Principles**](SOLID-Principles)
 * #### [**Separation of Concerns**](Separation-Of-Concerns)
 * #### [**Immutability & Thread Safety by Design**](Immutability-&-Thread-Safety-By-Design)
 * #### [**Type Safety & Null Safety by Design**](Type-Safety-&-Null-Safety-By-Design)
-* #### [**Framework Portability by Design**](Framework-Portability-By-Design)
 * #### [**Fail Fast & Explicit Validation**](Fail-Fast-&-Explicit-Validation)
 * #### [**Performance Awareness**](Performance-Awareness)
 
