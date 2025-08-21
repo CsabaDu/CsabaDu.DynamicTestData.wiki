@@ -4,7 +4,7 @@
 * ✅ **Type-safe and thread-safe** support for *MSTest*, *NUnit*, *xUnit*, *xUnit.v3*   
 * 💼 **Portable** data sources  
 * ⚙️ Test data **conversion, management and provisioning**  
-* 📖 Meaningful, traceable, **literal display name**  
+* 📖 Traceable, **descriptive display name**  
 * 🧩 **Modular design**, abstractions and ready-to-use integrations  
 
 ---
