@@ -4,4 +4,4 @@
 
 ---
 
-[← Previous](Separation-Of-Concerns) | [Back](Architectural-Principles-Realized) | [Next →](Type-Safety-&-Null-Safety-By-Design)
+[← Previous](Type-Safety-&-Null-Safety-By-Design) | [Back](Architectural-Principles-Realized) | [Next →](Fail-Fast-&-Explicit-Validation)
