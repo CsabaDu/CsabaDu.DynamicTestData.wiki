@@ -9,13 +9,15 @@ There are two mechanisms for this:
 * ##### [`DynamicObjectArraySource` Overriding in _NUnit_](DynamicObjectArraySource-Overriding-in-NUnit)  
 
 **When extending the base`DynamicDataSource` or its non-generic derivatives**:  
- - Use the base class method `WithOptionalDataStrategy<T>([NotNull] Func<T>, string, ArgsCode?, PropsCode?)` to override the strategy temporarily for a specific test data row.
+
+  Use the base class method `WithOptionalDataStrategy<T>([NotNull] Func<T>, string, ArgsCode?, PropsCode?)` to override the strategy temporarily for a specific test data row.
 
 ---
 * ##### [`DynamicObjectArrayRowSource` Overriding in _xUnit_](DynamicObjectArrayRowSource-Overriding-in-xUnit)  
 
 **When extending any derivative of `DynamicDataRowSource`**:  
- - Use the `IRow<TRow>.GetRow(ArgsCode?)` or `IRow<TRow>.GetRow(ArgsCode?, PropsCode?)` method to retrieve a test data row formatted according to the specified strategy.
+
+  Use the `IRow<TRow>.GetRow(ArgsCode?)` or `IRow<TRow>.GetRow(ArgsCode?, PropsCode?)` method to retrieve a test data row formatted according to the specified strategy.
 
 These mechanisms allow developers to override the default behavior without modifying the global configuration of the data source.
 
