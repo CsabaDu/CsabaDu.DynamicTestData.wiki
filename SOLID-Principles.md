@@ -18,4 +18,4 @@
 
 ---
 
-[← Previous](Project-Ecosystem) | [Back](Architecture) | [Next →](Types)
+[← Previous](Zero External Dependencies**](Zero-External-Dependencies) | [Back](Architectural-Principles-Realized) | [Next →](Immutability-&-Thread-Safety-By-Design)
