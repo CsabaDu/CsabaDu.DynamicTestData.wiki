@@ -1,4 +1,4 @@
-[← Documentation Index](Home) | [Quick Start Guide](Quick-Start-Guide) | [Project Ecosystem →](Project-Ecosystem)
+[Quick Start Guide](Quick-Start-Guide) | [Architecture →](Architecture)
 
 ---
 Run this command in the **NuGet Package Manager Console**:
