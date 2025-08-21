@@ -1,4 +1,4 @@
-[← Quick Start Guide](Quick-Start-Guide) | [Architecture →](Architecture)
+[← Types](Types) | [Sample Codes →](Sample-Codes)
 
 ---
 The `CsabaDu.DynamicTestData` framework extends across multiple specialized repositories, each tailored to integrate seamlessly with popular testing platforms. Below are the core and extension components: 
