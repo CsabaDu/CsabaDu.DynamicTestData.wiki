@@ -63,7 +63,7 @@
 ---
 **TestDataTypes Namespace**
 ---
-(Interfaces)  
+(Implementations)  
 
 [TestDataTypes Class Diagrams](TestDataTypes-Class-Diagrams)  
 
