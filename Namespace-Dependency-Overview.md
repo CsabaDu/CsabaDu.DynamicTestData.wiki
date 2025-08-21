@@ -4,4 +4,4 @@
 
 ---
 
-[← Previous](nterface-Structure-Overview) | [Next →](Interface-Structure-Overview)
+[← Previous](Interface-Structure-Overview) | [Next →](Interface-Structure-Overview)
