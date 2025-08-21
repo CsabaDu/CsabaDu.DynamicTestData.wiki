@@ -1,4 +1,4 @@
-[← Project Ecosystem](Project-Ecosystem) | [Architecture](Architecture) | [Types →](Types)
+[← Quick Start Guide](Quick-Start-Guide) | [Architecture](Architecture) | [Types →](Types)
 
 ---
 [***Interface Visual Structure***](Interface-Visual-Structure)
