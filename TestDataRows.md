@@ -40,9 +40,9 @@
 ---
 (Implementations)  
 
-[TestDataRows Class Diagrams](DataStrategyTypes-Class-Diagrams)  
+[TestDataRows Class Diagrams](TestDataRows-Class-Diagrams)  
 
-[Source code](https://github.com/CsabaDu/CsabaDu.DynamicTestData/tree/master/TestDataTypes/Interfaces) 
+[Source code](https://github.com/CsabaDu/CsabaDu.DynamicTestData/tree/master/TestDataRows) 
 
 ---
 
