@@ -1,4 +1,4 @@
-[← Project Ecosystem](Project-Ecosystem) | [Architecture](Architecture) | [Types →](Types)
+[← Quick Start Guide](Quick-Start-Guide) | [Architecture](Architecture) | [Types →](Types)
 
 ---
 This project is designed to **automatically generate human-readable descriptive test name** for each test case by combining  
