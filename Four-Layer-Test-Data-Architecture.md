@@ -3,7 +3,6 @@
 ---
 The test data types follow a four-layer inheritance structure:  
 
----
 #### **1. Base Layer (Core)**  
    Each concrete test data instance of all test data types can be accessed through the **base non-generic `ITestData` interface**.  
 
