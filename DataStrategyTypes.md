@@ -11,12 +11,16 @@
 
 ---
 
-#### 
+#### **`IDataStrategy`**
+ - **Purpose**: Represents a strategy for processing test data, defining how an `ITestData` instance should be turned into test data row. Extends `IEquatable<T>` to allow comparison of strategies.
+ - **Properties**:
+   - **`ArgsCode ArgsCode`**: Gets the `ITestData` instance processing strategy code.
+   - **`PropsCode PropsCode`**: Gets the property inclusion strategy code. 
 
 ---
 **DataStrategyTypes Namespace**
 ---
-(Interfaces)  
+(Implementations)  
 
 [DataStrategyTypes Class Diagrams](DataStrategyTypes-Class-Diagrams)  
 
