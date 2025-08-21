@@ -79,11 +79,10 @@ public class MyTestDataRowSource(ArgsCode argsCode, PropsCode propsCode)
         return GetRows(null);
 
         // Local method to add a row in consistent format
-        void add()
-            => AddReturns(
-                definition,
-                expected,
-                fooBar);
+        void add() => AddReturns(
+            definition,
+            expected,
+            fooBar);
     }
 }
 ```
