@@ -16,7 +16,7 @@ There are two mechanisms for this:
 
 [**`DynamicObjectArrayRowSource` Overriding in _xUnit_**](DynamicObjectArrayRowSource-Overriding-in-xUnit)  
 ---
-**When extending any derivative of `DynamicDataRowSource`**:  
+* **When extending any derivative of `DynamicDataRowSource`**:  
 
   Use the **`IRow<TRow>.GetRow(ArgsCode?)`** or **`IRow<TRow>.GetRow(ArgsCode?, PropsCode?)`** method to retrieve a test data row formatted according to the specified strategy.  
 
