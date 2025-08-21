@@ -3,6 +3,9 @@
 ---
 [***Interface Visual Structure***](Interface-Visual-Structure)
 
+This structure ensures reusability (share `ITestData` across frameworks) and maintainability (clear interface segregation). 
+
+---
 #### **Core Test Data Contracts (`TestDataTypes.Interfaces`)** 
 
 **Base Contracts**
@@ -76,8 +79,6 @@
   1. Define test data → `ITestData`/`ITestDataReturns`/`ITestDataThrows`.
   2. Convert to rows → `ITestDataRow` via `ITestDataRowFactory`.
   3. Provision to tests → `IDataRowHolder` → DynamicDataSources (e.g. `DynamicDataRowSource`).
-
-This structure ensures reusability (share `ITestData` across frameworks) and maintainability (clear interface segregation). 
 
 ---
 
