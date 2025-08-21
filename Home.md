@@ -11,8 +11,8 @@
 📘 **Documentation Index**
 ---
 ## 🚀 [**Quick Start Guide**](Quick-Start-Guide)  
-## 🌐 [**Project Ecosystem**](Project-Ecosystem)  
 ## 📐 [**Architecture**](Architecture)  
-## 🔍 [**Types**](Types)  
+## 🔍 [**Types**](Types)
+## 🌐 [**Project Ecosystem**](Project-Ecosystem)    
 ## 📚 [**Sample Codes**](Sample-Codes)  
 
