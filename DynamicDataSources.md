@@ -5,16 +5,16 @@
 ---
 (Implementations)  
 
----
 This namespace provides the foundational *abstract* classes for defining custom data sources. Since the framework is designed for **one data source per test class**, most critical members are `protected` - allowing implementers to access or override key behaviors while encapsulating internal logic. The public interface remains minimal, adhering to the framework's contracts while granting flexibility in derived classes.  
 
+---
 [DynamicDataSources Class Diagrams](DynamicDataSources-Class-Diagrams)  
 
 [Source code](https://github.com/CsabaDu/CsabaDu.DynamicTestData/tree/master/DynamicDataSources)  
 
----
 *(Note: Focus here is on the protected/overridable members, as they define the primary extension points.)*  
 
+---
 #### **`DynamicDataSource` Abstract Class**
   - **Purpose**: Provides a thread-safe base for dynamic test data sources. Implements `IDataStrategy` and serves as strategy controller for test data generation, with temporary strategy override options.
   - **Constructor**:
