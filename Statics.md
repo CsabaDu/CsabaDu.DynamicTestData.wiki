@@ -1,3 +1,3 @@
-[← Architecture](Architecture) | [Types →](Types) | [Sample Codes →](Sample-Codes)
+[← Architecture](Architecture) | [Types](Types) | [Sample Codes →](Sample-Codes)
 
 ---
