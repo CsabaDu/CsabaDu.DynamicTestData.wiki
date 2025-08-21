@@ -1,4 +1,4 @@
-[← Architecture](Architecture) | [Types](Types) | [Sample Codes →](Sample-Codes)
+[← Architecture](Architecture) | [Types](Types) | [Project Ecosystem →](Project-Ecosystem)
 
 ---
 **TestDataRows.Interfaces Namespace**
