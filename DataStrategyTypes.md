@@ -7,7 +7,7 @@
 
 [DataStrategyTypes Interfaces Class Diagrams](DataStrategyTypes-Interfaces-Class-Diagrams)  
 
-[Source code](https://github.com/CsabaDu/CsabaDu.DynamicTestData/tree/master/TestDataTypes/Interfaces) 
+[Source code](https://github.com/CsabaDu/CsabaDu.DynamicTestData/tree/master/DataStrategyTypes/Interfaces) 
 
 ---
 
@@ -24,7 +24,7 @@
 
 [DataStrategyTypes Class Diagrams](DataStrategyTypes-Class-Diagrams)  
 
-[Source code](https://github.com/CsabaDu/CsabaDu.DynamicTestData/tree/master/TestDataTypes/Interfaces) 
+[Source code](https://github.com/CsabaDu/CsabaDu.DynamicTestData/tree/master/DataStrategyTypes) 
 
 ---
 
