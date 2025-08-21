@@ -5,9 +5,9 @@
 ---
 (Implementations)  
 
-[Source code](https://github.com/CsabaDu/CsabaDu.DynamicTestData/tree/master/Statics)  
-
 [Statics Class Diagrams](Statics-Class-Diagrams)  
+
+[Source code](https://github.com/CsabaDu/CsabaDu.DynamicTestData/tree/master/Statics)  
 
 ---
 #### **`ArgsCode` Enum**:
