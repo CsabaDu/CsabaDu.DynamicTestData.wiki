@@ -1,4 +1,4 @@
-[← Documentation Index](Home) | [Quick Start Guide](Quick-Start-Guide) | [Project Ecosystem →](Project-Ecosystem)
+[Quick Start Guide](Quick-Start-Guide) | [Architecture →](Architecture)
 
 ---
 - Create a static instance of your custom data source class  
