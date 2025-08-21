@@ -4,4 +4,4 @@ Moreover, not only the framework itself is portable - the **implemented data sou
 
 ---
 
-[← Previous](Type-Safety-&-Null-Safety-By-Design) | [Back](Architectural-Principles-Realized) | [Next →](Separation-Of-Concerns)
+[← Previous](Type-Safety-&-Null-Safety-By-Design) | [Back](Architectural-Principles-Realized) | [Next →](Fail-Fast-&-Explicit-Validation)
