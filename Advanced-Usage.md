@@ -9,8 +9,10 @@ While **CsabaDu.DynamicTestData** offers intuitive, ready-to-use components for 
 ---
 This section presents native code examples that demonstrate advanced usage patterns - **without relying on any external dependencies** (besides the target test framework itself). These examples are designed to help you understand and apply the core concepts directly, using only the built-in capabilities of the framework. 
 
-In this section, we will focus on the following core advanced topics:
-- Temporary `DataStrategy` Overriding  
-- Generate Custom Display Name When Using `Argscode.Properties`
+In this section, we will focus on the following core advanced topics:  
+
+---
+* #### **Temporary `DataStrategy` Overriding**  
+* #### **Generate Custom Display Name When Using `Argscode.Properties`**  
 
 ---
