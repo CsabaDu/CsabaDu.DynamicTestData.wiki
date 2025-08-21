@@ -1,4 +1,4 @@
-[← Documentation Index](Home) | [Quick Start Guide](Quick-Start-Guide) | [Project Ecosystem →](Project-Ecosystem)
+[Quick Start Guide](Quick-Start-Guide) | [Architecture →](Architecture)
 
 ---
 For each test class, define a corresponding data source class by extending one of the following:  
