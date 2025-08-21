@@ -1,4 +1,4 @@
-[← Project Ecosystem](Project-Ecosystem) | [Architecture](Architecture) | [Types →](Types)
+[← Quick Start Guide](Quick-Start-Guide) | [Architecture](Architecture) | [Types →](Types)
 
 ---
 The test data types follow a four-layer inheritance structure:  
