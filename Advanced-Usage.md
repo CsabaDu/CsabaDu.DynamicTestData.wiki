@@ -2,7 +2,7 @@
 
 ---
 While **CsabaDu.DynamicTestData** offers intuitive, ready-to-use components for dynamic test data generation, its true strength lies in its **extensibility**. For test-framework-specific advanced implementations, refer to the [Sample Code Library](https://github.com/CsabaDu/CsabaDu.DynamicTestData.SampleCodes). You'll find:
-- **Ready-to-use extensions** for NUnit, xUnit, and xUnit.v3
+- **Ready-to-use extensions** for _NUnit_, _xUnit_, and _xUnit.v3_
 - **Intuitive sample implementations**
 - **Flexible abstractions** that support custom types, reusable data holders, and framework-specific enhancements
 
