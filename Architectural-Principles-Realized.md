@@ -4,7 +4,7 @@
 This project is meticulously designed to adhere to and exemplify the following foundational architectural principles (with examples):
 
 * #### [**Zero External Dependencies**](Zero-External-Dependencies)
-* #### [**Framework Portability by Design**](Framework-Portability-By-Design)
+* #### [**Framework Portability by Design**](Framework-Portability-by-Design)
 * #### [**High Maintainability Index**](High-Maintainability-Index)
 * #### [**SOLID Principles**](SOLID-Principles)
 * #### [**Separation of Concerns**](Separation-Of-Concerns)
