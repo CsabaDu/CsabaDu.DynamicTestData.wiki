@@ -3,6 +3,7 @@
 ---
 [***Interface Visual Structure***](Interface-Visual-Structure)
 
+---
 #### **Core Test Data Contracts (`TestDataTypes.Interfaces`)** 
 
 **Base Contracts**
@@ -17,6 +18,7 @@
   - **`ITestDataReturns<TStruct>`**: For non-nullable `ValueType` results.
   - **`ITestDataThrows<TException>`**: For expected `Exception` results.
 
+---
 #### **Test Data Rows (`TestDataRows.Interfaces`)** 
 
 **Row Conversion & Wrapping** 
@@ -26,6 +28,7 @@
     - **`ITestDataRow<TRow, TTestData>`**: Binds rows to specific `ITestData` types.
 - **`INamedTestDataRow<TRow>`**: Extends `ITestDataRow<TRow>` with named test case support.  
 
+---
 #### **Data Row Provisioning (`DataRowHolders.Interfaces`)**  
 
 **Row Management & Factories**
@@ -44,6 +47,7 @@
 - **`IRows<TRow>`**: Exposes rows as `IEnumerable<TRow>`.
 - **`INamedRows<TRow>`**: Provides enumeration of named rows.  
 
+---
 #### **Data Strategy (`DataStrategyTypes.Interfaces`)** 
 
 - **`IDataStrategy`**: Configures data generation behavior (e.g., row members), implements `IEquatable<T>`.  
