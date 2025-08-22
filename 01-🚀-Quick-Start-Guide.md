@@ -3,10 +3,10 @@
 ---
 Integrate **CsabaDu.DynamicTestData** into your test project in four simple steps:  
 
-1. ### [Install the NuGet Package](01.01-🚀-Install-The-NuGet-Package)  
-2. ### [Create a Dynamic Data Source Class](01.02-🚀-Create-A-Dynamic-Data-Source-Class)  
-3. ### [Declare the Data Source in Your Test Class](01.03-🚀-Declare-The-Data-Source-In-Your-Test-Class)  
-4. ### [Prepare Test Methods & Run Tests](01.04-Prepare-🚀-Test-Methods-&-Run-Tests)  
+1. ### 🚀 [Install the NuGet Package](01.01-🚀-Install-The-NuGet-Package)  
+2. ### 🚀 [Create a Dynamic Data Source Class](01.02-🚀-Create-A-Dynamic-Data-Source-Class)  
+3. ### 🚀 [Declare the Data Source in Your Test Class](01.03-🚀-Declare-The-Data-Source-In-Your-Test-Class)  
+4. ### 🚀 [Prepare Test Methods & Run Tests](01.04-Prepare-🚀-Test-Methods-&-Run-Tests)  
 
 ---
 
