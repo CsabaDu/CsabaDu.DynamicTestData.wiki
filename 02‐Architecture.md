@@ -1,4 +1,4 @@
-[← Quick Start Guide](Quick-Start-Guide) | [Types →](Types)
+[← Quick Start Guide](01-Quick-Start-Guide) | [Types →](Types)
 
 ---
 * ### [**Architectural Patterns**](Architectural-Patterns)  
