@@ -3,7 +3,7 @@
 ### 🎯 A robust, flexible, extensible, pure .NET framework to facilitate *dynamic data-driven testing*.
 * ⚙️ Test data **conversion, management and provisioning**  
 * 🧩 **Modular design**, abstractions and ready-to-use integrations  
-* 🔌 **Type-safe and thread-safe** support for *MSTest*, *NUnit*, *xUnit*, *xUnit.v3*   
+* 🦺 **Type-safe and thread-safe** support for *MSTest*, *NUnit*, *xUnit*, *xUnit.v3*   
 * 💼 **Portable** data sources  
 * 📖 Traceable **descriptive display names**  
 
