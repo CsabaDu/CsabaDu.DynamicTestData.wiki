@@ -1,4 +1,4 @@
-[← Project Ecosystem](Project-Ecosystem) | [Sample Codes](Sample-Codes)
+[← 🌍 Project Ecosystem](04-🌍-Project-Ecosystem) | [📚 Sample Codes](05-📚-Sample-Codes)
 
 ---
 
