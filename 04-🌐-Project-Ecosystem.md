@@ -1,4 +1,4 @@
-[← 03-🔍-Types](Types) | [05-📚-Sample Codes →](Sample-Codes)
+[← 🔍 Types](03-🔍-Types) | [📚 Sample Codes →](05-📚-Sample-Codes)
 
 ---
 The `CsabaDu.DynamicTestData` framework extends across multiple specialized repositories, each tailored to integrate seamlessly with popular testing platforms. Below are the core and extension components: 
