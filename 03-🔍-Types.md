@@ -3,7 +3,7 @@
 ---
 
 * ### [**Statics**](03.01-🔍-Statics)  
-* ### [**TestDataTypes**](TestDataTypes)  
+* ### [**TestDataTypes**](03.02-🔍-TestDataTypes)  
 * ### [**DataStrategyTypes**](DataStrategyTypes)  
 * ### [**TestDataRows**](TestDataRows)  
 * ### [**DataRowHolders**](DataRowHolders)  
