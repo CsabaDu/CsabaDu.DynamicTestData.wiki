@@ -1,4 +1,4 @@
-[← Quick Start Guide](Quick-Start-Guide) | [Architecture](Architecture) | [Types →](Types)
+[← 🚀 Quick Start Guide](01-🚀-Quick-Start-Guide) | [📐 Architecture](03-📐-Architecture) | [Types →](Types)
 
 This project leverages five core design patterns to enable flexible test data generation:  
 
