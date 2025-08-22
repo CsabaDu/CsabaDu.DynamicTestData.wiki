@@ -1,11 +1,11 @@
 # CsabaDu.DynamicTestData
 
 ### 🎯 A robust, flexible, extensible, pure .NET framework to facilitate *dynamic data-driven testing*.
-* 🔌 **Type-safe and thread-safe** support for *MSTest*, *NUnit*, *xUnit*, *xUnit.v3*   
-* 💼 **Portable** data sources  
 * ⚙️ Test data **conversion, management and provisioning**  
-* 📖 Traceable **descriptive display names**  
+* 🔌 **Type-safe and thread-safe** support for *MSTest*, *NUnit*, *xUnit*, *xUnit.v3*   
 * 🧩 **Modular design**, abstractions and ready-to-use integrations  
+* 💼 **Portable** data sources  
+* 📖 Traceable **descriptive display names**  
 
 ---
 📘 **Index**
