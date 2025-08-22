@@ -1,4 +1,4 @@
-[Architecture →](02-Architecture)
+[📐 Architecture →](02-📐-Architecture)
 
 ---
 Integrate **CsabaDu.DynamicTestData** into your test project in four simple steps:  
