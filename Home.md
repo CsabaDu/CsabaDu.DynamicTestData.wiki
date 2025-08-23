@@ -7,6 +7,7 @@
 * 💼 **Portable** data sources  
 * 📋 Traceable **descriptive display names**  
 
+---
 📘 **Index**
 ---
 ## 🚀 [**Quick Start Guide**](01-🚀-Quick-Start-Guide)  
