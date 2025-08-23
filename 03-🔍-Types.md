@@ -15,6 +15,6 @@ The **CsabaDu.DynamicTestData** framework defines its core and extension types a
 * ### 🔍 [**TestDataRows**](03.07-🔍-TestDataRows)  
 ---
 * ### 🔍 [**DataRowHolders.Interfaces**](03.08-🔍-DataRowHolders.Interfaces)  
-* ### 🔍 [**DataRowHolders**](03.05-🔍-DataRowHolders)  
+* ### 🔍 [**DataRowHolders**](03.09-🔍-DataRowHolders)  
 ---
-* ### 🔍 [**DynamicDataSources**](03.06-🔍-DynamicDataSources)  
+* ### 🔍 [**DynamicDataSources**](03.10-🔍-DynamicDataSources)  
