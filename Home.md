@@ -1,4 +1,4 @@
-# ![icon](https://github.com/CsabaDu/CsabaDu.DynamicTestData/blob/master/icon.png) [CsabaDu.DynamicTestData](https://github.com/CsabaDu/CsabaDu.DynamicTestData)
+# [CsabaDu.DynamicTestData](https://github.com/CsabaDu/CsabaDu.DynamicTestData)  
 
 ### 🎯 A robust, flexible, extensible, pure .NET framework to facilitate *dynamic data-driven testing*.
 * ⚙️ Test data **conversion, management and provisioning**  
@@ -7,7 +7,7 @@
 * 💼 **Portable** data sources  
 * 📋 Traceable **descriptive display names**  
 
----
+---![alt](url)
 📘 **Index**
 ---
 ## 🚀 [**Quick Start Guide**](01-🚀-Quick-Start-Guide)  
