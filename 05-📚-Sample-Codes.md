@@ -9,4 +9,4 @@
 * ### 📚 [**Sample Testable Class**](05.01-📚-Sample-Testable-Class)
 * ### 📚 [**Usage**](05.02-📚-Usage)
 * ### 📚 [**Advanced Usage**](05.03-📚-Advanced-Usage)
-* ### 📚 [**Test-Framework-Specific Data Types Support**](05.04-📚-Test-Framework-Specific-Data-Types-Support)
+* ### 📚 [**Test-Framework-Specific Types Support**](05.04-📚-Test-Framework-Specific-Types-Support)
