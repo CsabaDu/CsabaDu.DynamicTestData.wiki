@@ -9,7 +9,7 @@ The **CsabaDu.DynamicTestData** framework defines its core and extension types a
 * ### 🔍 [**TestDataTypes**](03.03-🔍-TestDataTypes)  
 ---
 * ### 🔍 [**DataStrategyTypes.Interfaces**](03.04-🔍-DataStrategyTypes.Interfaces)  
-* ### 🔍 [**DataStrategyTypes**](03.03-🔍-DataStrategyTypes)  
+* ### 🔍 [**DataStrategyTypes**](03.05-🔍-DataStrategyTypes)  
 ---
 * ### 🔍 [**TestDataRows.Interfaces**](03.06-🔍-TestDataRows.Interfaces)  
 * ### 🔍 [**TestDataRows**](03.04-🔍-TestDataRows)  
