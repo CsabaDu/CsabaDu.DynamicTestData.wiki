@@ -1,7 +1,7 @@
 [📐 Architecture →](02-📐-Architecture)
 
 ---
-Integrate **CsabaDu.DynamicTestData** into your test project in four simple steps:  
+🎯 Integrate **CsabaDu.DynamicTestData** into your test project in four simple steps:  
 
 1. ### 🚀 [Install the NuGet Package](01.01-🚀-Install-The-NuGet-Package)  
 2. ### 🚀 [Create a Dynamic Data Source Class](01.02-🚀-Create-A-Dynamic-Data-Source-Class)  
