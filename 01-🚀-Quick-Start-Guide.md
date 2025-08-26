@@ -6,7 +6,7 @@
 1. ### 🚀 [Install the NuGet Package](01.01-🚀-Install-The-NuGet-Package)  
 2. ### 🚀 [Create a Dynamic Data Source Class](01.02-🚀-Create-A-Dynamic-Data-Source-Class)  
 3. ### 🚀 [Create Data Source Methods](01.03-🚀-Create-Data-Source-Methods)  
-4. ### 🚀 [Declare the Data Source in Your Test Class](01.04-🚀-Declare-The-Data-Source-In-Your-Test-Class)  
+4. ### 🚀 [Declare the Dynamic Data Source in Your Test Class](01.04-🚀-Declare-The-Dynamic-Data-Source-In-Your-Test-Class)  
 5. ### 🚀 [Prepare Test Methods & Run Tests](01.05-🚀-Prepare-Test-Methods-&-Run-Tests)  
 
 ---
