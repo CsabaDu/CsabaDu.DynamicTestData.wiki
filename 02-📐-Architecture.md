@@ -6,6 +6,6 @@
 * ### 📐 [**Four-Layer Test Data Architecture**](02.03-📐-Four-Layer-Test-Data-Architecture)  
 * ### 📐 [**Self-Documenting Test Cases**](02.04-📐-Self-Documenting-Test-Cases)
 * ### 📐 [**Separation of Concerns**](02.05-📐-Separation-of-Concerns)  
-* ### 📐 [**Layered Structure**](02.06-📐-Layered-Structure)  
+* ### 📐 [**Namespace Hierarchy**](02.06-📐-Namespace-Hierarchy)  
 * ### 📐 [**Architectural Principles Realized**](02.07-📐-Architectural-Principles-Realized) 
 * ### 📐 [**Extensibility & Ready-to-Use Implementations**](02.08-📐-Extensibility-&-Ready-to-Use-Implementations)  
