@@ -10,7 +10,7 @@
 ---
 📘 **Index**
 ---
-## 💡 [**Usability, Trade-Offs & When to Use**](00-💡-Usability,-TradeOffs-&-When-to-Use)
+## 💡 [**Introduction to CsabaDu.DynamicTestData**](00-💡-Introduction-to-CsabaDu.DynamicTestData)
 ## 🚀 [**Quick Start Guide**](01-🚀-Quick-Start-Guide)  
 ## 📐 [**Architecture**](02-📐-Architecture)  
 ## 🔍 [**Types**](03-🔍-Types)
