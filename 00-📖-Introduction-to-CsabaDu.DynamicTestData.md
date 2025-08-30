@@ -24,7 +24,7 @@
 
 ---
 
-⚠️ ⚖️ ### Trade-Offs & Considerations  
+### ⚠️ ⚖️ Trade-Offs & Considerations  
 
 While the framework offers powerful abstractions and extensible model for dynamic, type-safe, and reusable test data for testing across .NET frameworks, it introduces trade-offs that reflect its design philosophy. These are not limitations in capability, but considerations in complexity, learning curve, and developer expectations.
 
