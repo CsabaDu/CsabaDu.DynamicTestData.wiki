@@ -32,35 +32,6 @@ While the framework offers powerful abstractions and extensible model for dynami
 
 ---
 #### 📈 [Advantages of CsabaDu.DynamicTestData](00.01-📈-Advantages-of-CsabaDu.DynamicTestData)
-
-- **Framework-Agnostic by Design**  
-Works seamlessly with MSTest, NUnit, xUnit, and xUnit.v3 - without requiring framework-specific interfaces. Even basic usage (e.g. `DynamicObjectArraySource`) is fully portable and minimal to integrate.
-
-- **Extensibility Through Strategy**  
-Built around abstract types and design patterns (Strategy, Composite, Memento), allowing developers to customize behavior, extend test data logic, and adapt to evolving test needs.
-
-- **Type & Thread Safety**  
-Immutable test data and `AsyncLocal` strategy management ensure safe execution in parallel and async environments.  
-Includes test case equality filtering via unique display names - especially useful in xUnit.v3’s async-safe `MemberDataAttributeBase`.
-
-- **Flexible Data Modeling**  
-The **data strategy pattern** allows test parameters to be dynamically mapped from constructor arguments or properties - giving developers control over how test data is structured and consumed.
-
-- **Rich Test Semantics**  
-Supports return-value validation (`TestDataReturns<>`) and exception testing (`TestDataThrows<>`) with built-in logic for expected outcomes.  
-Encapsulates test intent clearly and consistently.
-
-- **Self-Documenting Test Cases**  
-Auto-generates readable test names via overridden `ToString()` - improving traceability, auditability, and debugging clarity.
-
-- **Reusable Across Frameworks**  
-Test data methods like `GetCompareToArgs()` can be reused across multiple frameworks with minimal adaptation - reducing duplication and improving maintainability.
-
-- **Zero Dependencies**  
-Pure .NET implementation with no third-party packages - ensuring lightweight integration and full control over the codebase.
-
----
-
 #### 📉 [Disadvantages of CsabaDu.DynamicTestData](00.02-📉-Disadvantages-of-CsabaDu.DynamicTestData)
 
 
