@@ -38,9 +38,9 @@ While the framework offers powerful abstractions and extensible model for dynami
 
 ---
 
-## ✅ When to Use vs. ❌ When Not to Use CsabaDu.DynamicTestData
+### ✅ When to Use vs. ❌ When Not to Use CsabaDu.DynamicTestData
 
-### ✅ Use It When:
+#### ✅ **Use It When**:
 - You need **strongly-typed, reusable test data** across multiple test methods or frameworks.
 - Your test cases involve **complex input combinations**, return values, or exception scenarios.
 - You want **self-documenting test names** via `ToString()` for better traceability.
@@ -50,7 +50,7 @@ While the framework offers powerful abstractions and extensible model for dynami
 - You plan to support **multiple test frameworks** with shared test data logic.
 - You want to **shift test parameters** flexibly between constructor arguments and properties using the data strategy pattern.
 
-### ❌ Avoid It When:
+#### ❌ **Avoid It When**:
 - Your tests are extremely simple and static, with no reuse or dynamic input.
 - You prefer flat, unpacked parameters and don’t need encapsulation or abstraction.
 - You’re unfamiliar with or unwilling to adopt design patterns or generic programming concepts.
