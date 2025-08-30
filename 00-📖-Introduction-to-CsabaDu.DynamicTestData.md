@@ -1,6 +1,7 @@
 
 **CsabaDu.DynamicTestData** is a flexible and extensible framework designed to facilitate dynamic, data-driven testing in the .NET ecosystem. It provides a unified model for generating, managing, and consuming test data across MSTest, NUnit, xUnit, and xUnit.v3 - whether your tests are simple or highly structured.
 
+---
 ### 🔑 Key Features
 
 * #### **Dynamic Test Data Generation**  
@@ -23,89 +24,65 @@
   Whether you're writing a one-off test or building a reusable test suite, the framework supports lightweight usage patterns and scales effortlessly to complex, strategy-driven scenarios.
 
 ---
-
-### ⚠️ ⚖️ Trade-Offs & Considerations  
+### ⚖️ Trade-Offs & Considerations  
 
 While the framework offers powerful abstractions and extensible model for dynamic, type-safe, and reusable test data for testing across .NET frameworks, it introduces trade-offs that reflect its design philosophy. These are not limitations in capability, but considerations in complexity, learning curve, and developer expectations.
 
-## 📈 Advantages of CsabaDu.DynamicTestData
+---
+#### 📈 Advantages of CsabaDu.DynamicTestData
 
-### ✅ Framework-Agnostic by Design  
+- **Framework-Agnostic by Design**  
 Works seamlessly with MSTest, NUnit, xUnit, and xUnit.v3 - without requiring framework-specific interfaces. Even basic usage (e.g. `DynamicObjectArraySource`) is fully portable and minimal to integrate.
 
-### 🧩 Extensibility Through Strategy  
+- **Extensibility Through Strategy**  
 Built around abstract types and design patterns (Strategy, Composite, Memento), allowing developers to customize behavior, extend test data logic, and adapt to evolving test needs.
 
-### 🔐 Type & Thread Safety  
+- **Type & Thread Safety**  
 Immutable test data and `AsyncLocal` strategy management ensure safe execution in parallel and async environments.  
 Includes test case equality filtering via unique display names - especially useful in xUnit.v3’s async-safe `MemberDataAttributeBase`.
 
-### 🧠 Flexible Data Modeling  
+- **Flexible Data Modeling**  
 The **data strategy pattern** allows test parameters to be dynamically mapped from constructor arguments or properties - giving developers control over how test data is structured and consumed.
 
-### 🧪 Rich Test Semantics  
+- **Rich Test Semantics**  
 Supports return-value validation (`TestDataReturns<>`) and exception testing (`TestDataThrows<>`) with built-in logic for expected outcomes.  
 Encapsulates test intent clearly and consistently.
 
-### 📝 Self-Documenting Test Cases  
+- **Self-Documenting Test Cases**  
 Auto-generates readable test names via overridden `ToString()` - improving traceability, auditability, and debugging clarity.
 
-### 🔄 Reusable Across Frameworks  
+- **Reusable Across Frameworks**  
 Test data methods like `GetCompareToArgs()` can be reused across multiple frameworks with minimal adaptation - reducing duplication and improving maintainability.
 
-### 🛠️ Zero Dependencies  
+- **Zero Dependencies**  
 Pure .NET implementation with no third-party packages - ensuring lightweight integration and full control over the codebase.
 
 ---
 
 ### 📉 Disadvantages of CsabaDu.DynamicTestData
 
-
----
-
-### 🧠 Advanced Abstractions  
+- **Advanced Abstractions**  
 The framework introduces concepts like strategy codes (`ArgsCode`, `PropsCode`), generic test data types (`TestDataReturns<>`, `TestDataThrows<>`), and row sources. These abstractions offer flexibility and extensibility, but may require orientation for developers unfamiliar with design patterns or generic programming.
 
----
-
-### 🧩 Perceived Setup Overhead  
+- **Perceived Setup Overhead**  
 For very simple tests, the initial setup - defining factory methods, holder classes, and strategy codes - may seem excessive.  
 However, if you're already generating dynamic test data manually (e.g. using `yield return` with `object?[]`), this framework often **reduces total effort** by centralizing logic, automating naming, and improving reuse.
 
----
-
-### 🔍 Debugging Complexity  
+- **Debugging Complexity**  
 Test failures may involve tracing through layered abstractions such as strategy resolution, property mapping, or row source logic.  
 Auto-generated display names via `ToString()` help clarify test intent, but misconfigured strategies or mismatched values can obscure the root cause. Exception scenarios (e.g. `TestDataThrows<>`) are well-supported but require understanding of expected vs. actual behavior encapsulation.
 
----
-
-### 🛠️ Framework Integration (Optional, Not Required)  
+- **Framework Integration (Optional, Not Required)**  
 Full-featured integration (e.g. using `TestCaseData` or `DynamicTheoryDataHolder`) requires framework-specific row sources and attributes.  
 However, **basic usage via `DynamicObjectArraySource` is fully framework-agnostic**, requires no custom attributes, and integrates seamlessly with MSTest, NUnit, xUnit, and xUnit.v3 - making it ideal for lightweight or exploratory testing.
 
----
-
-### 🧪 Test Method Signature Style  
+- **Test Method Signature Style**  
 Test methods typically accept a single `TTestData` parameter, which encapsulates all test inputs.  
-Thanks to the **data strategy pattern**, this parameter can dynamically map values from constructor arguments or properties - allowing concise, readable signatures like:
+Thanks to the **data strategy pattern**, this parameter can dynamically map values from constructor arguments or properties - allowing concise, readable signatures. This preserves clarity while enabling flexible test data modeling. Developers unfamiliar with encapsulated test inputs may need time to adjust.
 
-```csharp
-[Theory, MemberTestData(nameof(BirthDayConstructorInvalidArgs))]
-public void Ctor_invalidArgs_throwsArgumentException(ArgumentException expected, string? name)
-```
-
-This preserves clarity while enabling flexible test data modeling. Developers unfamiliar with encapsulated test inputs may need time to adjust.
-
----
-
-### 📦 Beta Stability  
+- **Beta Stability**  
 As the framework is currently in beta (v2.0.5), long-term API stability and enterprise adoption may be cautious.  
 That said, the project is actively maintained, with growing documentation, extension repositories, and a clear roadmap toward MVP finalization.
-
----
-
-Awesome, Csaba! Here's a polished **When to Use vs. When Not to Use** guide followed by a **Mermaid flowchart** you can embed directly into your wiki for visual clarity.
 
 ---
 
