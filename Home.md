@@ -10,7 +10,7 @@
 ---
 📘 **Index**
 ---
-## 📖 [**Introduction to CsabaDu.DynamicTestData**](00-📖-Introduction-to-CsabaDu.DynamicTestData)
+## 📖 [**Introduction**](00-📖-Introduction)
 ## 🚀 [**Quick Start Guide**](01-🚀-Quick-Start-Guide)  
 ## 📐 [**Architecture**](02-📐-Architecture)  
 ## 🔍 [**Types**](03-🔍-Types)
