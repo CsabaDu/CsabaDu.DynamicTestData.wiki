@@ -57,8 +57,9 @@ While the framework offers powerful abstractions and extensible model for dynami
 - You need immediate results and don’t have time to learn the framework’s structure (e.g. strategy codes, row sources).
 - You're working in a constrained environment where introducing new abstractions is discouraged.
 
-
 ---
+#### ❔ **Decision Flow: Should You Use CsabaDu.DynamicTestData?**
+
 ![CsabaDu_DynamicTestData_UseWhen](https://raw.githubusercontent.com/CsabaDu/CsabaDu.DynamicTestData/refs/heads/master/_Images/CsabaDu_DynamicTestData_UseWhen.svg)  
 
 
