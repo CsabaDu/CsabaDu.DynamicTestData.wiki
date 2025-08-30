@@ -26,7 +26,7 @@
   Whether you're writing a one-off test or building a reusable test suite, the framework supports lightweight usage patterns and scales effortlessly to complex, strategy-driven scenarios.
 
 * #### **Tailored Abstractions for Framework-Specific Extensions**  
-Includes dedicated abstractions for _NUnit_, _xUnit_, and _xUnit.v3_ - such as interfaces and abstract classes of data rows, row holders and dynamic data sources - allowing seamless alignment with each framework’s native test infrastructure.
+  Includes dedicated abstractions for _NUnit_, _xUnit_, and _xUnit.v3_ - such as interfaces and abstract classes of data rows, row holders and dynamic data sources - allowing seamless alignment with each framework’s native test infrastructure.
 
 ---
 ### ⚖️ Trade-Offs & Considerations  
