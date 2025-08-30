@@ -31,7 +31,7 @@
 While the framework offers powerful abstractions and extensible model for dynamic, type-safe, and reusable test data for testing across .NET frameworks, it introduces trade-offs that reflect its design philosophy. These are not limitations in capability, but considerations in complexity, learning curve, and developer expectations.
 
 #### 📖 [Advantages of CsabaDu.DynamicTestData](00.01-📖-Advantages-of-CsabaDu.DynamicTestData)
-#### 📖 [Disadvantages of CsabaDu.DynamicTestData](00.02-📉-Disadvantages-of-CsabaDu.DynamicTestData)
+#### 📖 [Disadvantages of CsabaDu.DynamicTestData](00.02-📖-Disadvantages-of-CsabaDu.DynamicTestData)
 
 ---
 
