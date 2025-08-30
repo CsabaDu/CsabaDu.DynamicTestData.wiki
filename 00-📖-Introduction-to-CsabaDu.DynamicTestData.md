@@ -3,29 +3,32 @@
 
 ### 🔑 Key Features
 
-- **Dynamic Test Data Generation**  
-  Unlike xUnit’s `TheoryData`, which supports dynamic execution of statically defined data, this framework enables true dynamic generation of test data—built at runtime, shaped by strategy, and reusable across test methods and frameworks.
+* #### **Dynamic Test Data Generation**  
+  Unlike xUnit’s `TheoryData`, which supports dynamic execution of statically defined data, this framework enables true dynamic generation of test data - built at runtime, shaped by strategy, and reusable across test methods and frameworks.
 
-- **Descriptive, Unique Test Names**  
+* #### **Descriptive, Unique Test Names**  
   Test cases are intrinsically named using an overridden `ToString()` method, producing readable, traceable, and unique display names. Custom naming strategies are also supported for full control over test output.
 
-- **Dedicated Support for Specialized Test Scenarios**  
+* #### **Dedicated Support for Specialized Test Scenarios**  
   - **Returns**: Classic data-driven tests where expected return values are validated against inputs.  
   - **Throws**: Exception-based tests that assert not only the type but also the details of thrown exceptions.
 
-- **Portable & Reusable Data Sources**  
-  Test data can be consumed via framework-specific row sources or through fully framework-agnostic object arrays—making it easy to integrate with MSTest, NUnit, xUnit, and xUnit.v3.  
-  Once defined, the same test data logic can be reused across multiple test methods, classes, and even frameworks - reducing duplication and improving maintainability.
+* #### **Portable & Reusable Data Sources**  
+  Test data can be consumed via framework-specific row sources or through fully framework-agnostic object arrays—making it easy to integrate with MSTest, NUnit, xUnit, and xUnit.v3. Once defined, the same test data logic can be reused across multiple test methods, classes, and even frameworks - reducing duplication and improving maintainability.
 
-- **Type Safety & Thread Safety**  
+* #### **Type Safety & Thread Safety**  
   Strongly-typed test data ensures compile-time safety, while `AsyncLocal` strategy management guarantees thread-safe execution in parallel and asynchronous environments.
 
-- **Scalable from Simple to Complex**  
+* #### **Scalable from Simple to Complex**  
   Whether you're writing a one-off test or building a reusable test suite, the framework supports lightweight usage patterns and scales effortlessly to complex, strategy-driven scenarios.
 
 ---
 
-## 🌟 Advantages of CsabaDu.DynamicTestData
+⚠️ ⚖️ ### Trade-Offs & Considerations  
+
+While the framework offers powerful abstractions and extensible model for dynamic, type-safe, and reusable test data for testing across .NET frameworks, it introduces trade-offs that reflect its design philosophy. These are not limitations in capability, but considerations in complexity, learning curve, and developer expectations.
+
+## 📈 Advantages of CsabaDu.DynamicTestData
 
 ### ✅ Framework-Agnostic by Design  
 Works seamlessly with MSTest, NUnit, xUnit, and xUnit.v3 - without requiring framework-specific interfaces. Even basic usage (e.g. `DynamicObjectArraySource`) is fully portable and minimal to integrate.
@@ -55,9 +58,8 @@ Pure .NET implementation with no third-party packages - ensuring lightweight int
 
 ---
 
-## ⚠️ Disadvantages of CsabaDu.DynamicTestData
+### 📉 Disadvantages of CsabaDu.DynamicTestData
 
-While the framework offers powerful abstractions for dynamic, type-safe, and reusable test data, it introduces trade-offs that reflect its design philosophy. These are not limitations in capability, but considerations in complexity, learning curve, and developer expectations.
 
 ---
 
