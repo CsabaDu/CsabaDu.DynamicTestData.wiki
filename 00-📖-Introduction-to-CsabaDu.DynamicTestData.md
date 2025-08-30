@@ -30,33 +30,8 @@
 
 While the framework offers powerful abstractions and extensible model for dynamic, type-safe, and reusable test data for testing across .NET frameworks, it introduces trade-offs that reflect its design philosophy. These are not limitations in capability, but considerations in complexity, learning curve, and developer expectations.
 
----
 #### 📈 [Advantages of CsabaDu.DynamicTestData](00.01-📈-Advantages-of-CsabaDu.DynamicTestData)
 #### 📉 [Disadvantages of CsabaDu.DynamicTestData](00.02-📉-Disadvantages-of-CsabaDu.DynamicTestData)
-
-
-- **Advanced Abstractions**  
-The framework introduces concepts like strategy codes (`ArgsCode`, `PropsCode`), generic test data types (`TestDataReturns<>`, `TestDataThrows<>`), and row sources. These abstractions offer flexibility and extensibility, but may require orientation for developers unfamiliar with design patterns or generic programming.
-
-- **Perceived Setup Overhead**  
-For very simple tests, the initial setup - defining factory methods, holder classes, and strategy codes - may seem excessive.  
-However, if you're already generating dynamic test data manually (e.g. using `yield return` with `object?[]`), this framework often **reduces total effort** by centralizing logic, automating naming, and improving reuse.
-
-- **Debugging Complexity**  
-Test failures may involve tracing through layered abstractions such as strategy resolution, property mapping, or row source logic.  
-Auto-generated display names via `ToString()` help clarify test intent, but misconfigured strategies or mismatched values can obscure the root cause. Exception scenarios (e.g. `TestDataThrows<>`) are well-supported but require understanding of expected vs. actual behavior encapsulation.
-
-- **Framework Integration (Optional, Not Required)**  
-Full-featured integration (e.g. using `TestCaseData` or `DynamicTheoryDataHolder`) requires framework-specific row sources and attributes.  
-However, **basic usage via `DynamicObjectArraySource` is fully framework-agnostic**, requires no custom attributes, and integrates seamlessly with MSTest, NUnit, xUnit, and xUnit.v3 - making it ideal for lightweight or exploratory testing.
-
-- **Test Method Signature Style**  
-Test methods typically accept a single `TTestData` parameter, which encapsulates all test inputs.  
-Thanks to the **data strategy pattern**, this parameter can dynamically map values from constructor arguments or properties - allowing concise, readable signatures. This preserves clarity while enabling flexible test data modeling. Developers unfamiliar with encapsulated test inputs may need time to adjust.
-
-- **Beta Stability**  
-As the framework is currently in beta (v2.0.5), long-term API stability and enterprise adoption may be cautious.  
-That said, the project is actively maintained, with growing documentation, extension repositories, and a clear roadmap toward MVP finalization.
 
 ---
 
