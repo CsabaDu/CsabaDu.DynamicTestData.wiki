@@ -17,7 +17,7 @@
   - **Throws**: Exception-based tests that assert not only the type but also the details of thrown exceptions.
 
 * #### **Portable & Reusable Data Sources**  
-  Test data can be consumed via framework-specific row sources or through fully framework-agnostic object arrays—making it easy to integrate with MSTest, NUnit, xUnit, and xUnit.v3. Once defined, the same test data logic can be reused across multiple test methods, classes, and even frameworks - reducing duplication and improving maintainability.
+  Test data can be consumed via framework-specific row sources or through fully framework-agnostic object arrays - making it easy to integrate with MSTest, NUnit, xUnit, and xUnit.v3. Once defined, the same test data logic can be reused across multiple test methods, classes, and even frameworks - reducing duplication and improving maintainability.
 
 * #### **Type Safety & Thread Safety**  
   Strongly-typed test data ensures compile-time safety, while `AsyncLocal` strategy management guarantees thread-safe execution in parallel and asynchronous environments.
