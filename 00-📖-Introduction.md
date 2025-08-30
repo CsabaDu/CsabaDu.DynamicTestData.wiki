@@ -58,7 +58,7 @@ While the framework offers powerful abstractions and extensible model for dynami
 - You're working in a constrained environment where introducing new abstractions is discouraged.
 
 ---
-#### ❔ **Decision Flow: Should You Use CsabaDu.DynamicTestData?**
+#### ❔ **Decision Flow: Should You Use _CsabaDu.DynamicTestData_?**
 
 ![CsabaDu_DynamicTestData_UseWhen](https://raw.githubusercontent.com/CsabaDu/CsabaDu.DynamicTestData/refs/heads/master/_Images/CsabaDu_DynamicTestData_UseWhen.svg)  
 
