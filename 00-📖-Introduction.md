@@ -59,19 +59,6 @@ While the framework offers powerful abstractions and extensible model for dynami
 
 
 ---
+![CsabaDu_DynamicTestData_UseWhen](https://raw.githubusercontent.com/CsabaDu/CsabaDu.DynamicTestData/refs/heads/master/_Images/CsabaDu_DynamicTestData_UseWhen.svg)  
 
-## 🧭 Mermaid Flowchart: Should You Use CsabaDu.DynamicTestData?
-
-
-```mermaid
-flowchart TD
-    A[Are your test inputs dynamic or reusable?] -->|Yes| B[Do you need type safety, exception handling, or return value validation?]
-    A -->|No| G[Use simpler static test patterns]
-
-    B -->|Yes| C[Do you want to support multiple test frameworks with shared logic?]
-    B -->|No| F[Use simpler dynamic patterns like yield-return or TheoryData]
-
-    C -->|Yes| D[✅ Use CsabaDu.DynamicTestData]
-    C -->|No| E[Use framework-specific dynamic data sources]
-```
 
