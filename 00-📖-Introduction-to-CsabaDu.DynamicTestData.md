@@ -29,7 +29,7 @@
 While the framework offers powerful abstractions and extensible model for dynamic, type-safe, and reusable test data for testing across .NET frameworks, it introduces trade-offs that reflect its design philosophy. These are not limitations in capability, but considerations in complexity, learning curve, and developer expectations.
 
 ---
-#### 📈 Advantages of CsabaDu.DynamicTestData
+#### 📈 [Advantages of CsabaDu.DynamicTestData](00.01-📈-Advantages-of-CsabaDu.DynamicTestData)
 
 - **Framework-Agnostic by Design**  
 Works seamlessly with MSTest, NUnit, xUnit, and xUnit.v3 - without requiring framework-specific interfaces. Even basic usage (e.g. `DynamicObjectArraySource`) is fully portable and minimal to integrate.
@@ -59,7 +59,8 @@ Pure .NET implementation with no third-party packages - ensuring lightweight int
 
 ---
 
-### 📉 Disadvantages of CsabaDu.DynamicTestData
+#### 📉 [Disadvantages of CsabaDu.DynamicTestData](00.02-📉-Disadvantages-of-CsabaDu.DynamicTestData)
+
 
 - **Advanced Abstractions**  
 The framework introduces concepts like strategy codes (`ArgsCode`, `PropsCode`), generic test data types (`TestDataReturns<>`, `TestDataThrows<>`), and row sources. These abstractions offer flexibility and extensibility, but may require orientation for developers unfamiliar with design patterns or generic programming.
