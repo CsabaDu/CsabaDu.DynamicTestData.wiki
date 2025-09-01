@@ -44,7 +44,7 @@ While the framework offers powerful abstractions and extensible model for dynami
 - You need **strongly-typed, reusable test data** across multiple test methods or frameworks.
 - Your test cases involve **complex input combinations**, return values, or exception scenarios.
 - You want **self-documenting test names** via `ToString()` for better traceability.
-- You're already generating dynamic test data manually (e.g. `yield return`) and want to reduce boilerplate.
+- You're **already generating dynamic test data manually** (e.g. `yield return`) and want to reduce boilerplate.
 - You need **thread-safe execution** in async or parallel test environments.
 - You want to **encapsulate test logic** using design patterns like Strategy, Composite, or Memento.
 - You plan to support **multiple test frameworks** with shared test data logic.
