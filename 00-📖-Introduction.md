@@ -49,6 +49,7 @@ While the framework offers powerful abstractions and extensible model for dynami
 - You want to **encapsulate test logic** using design patterns like Strategy, Composite, or Memento.
 - You plan to support **multiple test frameworks** with shared test data logic.
 - You want to **shift test parameters** flexibly between constructor arguments and properties using the data strategy pattern.
+- You want a consistent, long-term **solution for dynamic data-driven testing that integrates smoothly with your chosen test framework** - using built-in extension points and ready-to-use extensions for _MSTest_, _NUnit_, _xUnit_, or _xUnit.v3_.
 
 #### ❌ **Avoid It When**:
 - Your tests are extremely simple and static, with no reuse or dynamic input.
