@@ -20,7 +20,7 @@
   Test data can be consumed via framework-specific row sources or through fully framework-agnostic object arrays - making it easy to integrate with _MSTest_, _NUnit_, _xUnit_, and _xUnit.v3_. Once defined, the same test data logic can be reused across multiple test methods, classes, and even frameworks - reducing duplication and improving maintainability.
 
 * #### **Type Safety & Thread Safety**  
-  Strongly-typed test data ensures compile-time safety, while `AsyncLocal` strategy management guarantees thread-safe execution in parallel and asynchronous environments.
+  Strongly-typed test data ensures compile-time safety, while immutable types and `AsyncLocal` strategy management guarantees thread-safe execution in parallel and asynchronous environments.
 
 * #### **Scalable from Simple to Complex**  
   Whether you're writing a one-off test or building a reusable test suite, the framework supports lightweight usage patterns and scales effortlessly to complex, strategy-driven scenarios.
