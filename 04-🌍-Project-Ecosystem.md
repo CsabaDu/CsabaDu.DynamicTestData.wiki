@@ -1,12 +1,12 @@
 [← 🔍 Types](03-🔍-Types) | [📚 Sample Codes →](05-📚-Sample-Codes)
 
 ---
-🎯 The `CsabaDu.DynamicTestData` framework extends across multiple specialized repositories, each tailored to integrate seamlessly with popular testing platforms. Below are the core and extension components: 
+🎯 The `CsabaDu.DynamicTestData` framework extends across multiple specialized repositories, each tailored to integrate seamlessly with popular testing platforms. Below are the NuGet packages of core and extension components: 
 
-- 🔗 [Core Framework](https://github.com/CsabaDu/CsabaDu.DynamicTestData)
-- 🔗 [NUnit Extension](https://github.com/CsabaDu/CsabaDu.DynamicTestData.NUnit)
-- 🔗 [xUnit Extension](https://github.com/CsabaDu/CsabaDu.DynamicTestData.xUnit)
-- 🔗 [xUnit.v3 Extension](https://github.com/CsabaDu/CsabaDu.DynamicTestData.xUnit.v3)
+- 🔗 [Core Framework](https://www.nuget.org/packages/CsabaDu.DynamicTestData)
+- 🔗 [NUnit Extension](https://www.nuget.org/packages/CsabaDu.DynamicTestData.NUnit)
+- 🔗 [xUnit Extension](https://www.nuget.org/packages/CsabaDu.DynamicTestData.xUnit)
+- 🔗 [xUnit.v3 Extension](www.nuget.org/packages/CsabaDu.DynamicTestData.xUnit.v3)
 
 🛠️ Practical examples demonstrating framework capabilities across different testing scenarios: 
 
