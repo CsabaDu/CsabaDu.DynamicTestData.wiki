@@ -6,7 +6,7 @@
 - 🔗 [Core Framework](https://www.nuget.org/packages/CsabaDu.DynamicTestData#versions-body-tab)
 - 🔗 [NUnit Extension](https://www.nuget.org/packages/CsabaDu.DynamicTestData.NUnit#versions-body-tab)
 - 🔗 [xUnit Extension](https://www.nuget.org/packages/CsabaDu.DynamicTestData.xUnit#versions-body-tab)
-- 🔗 [xUnit.v3 Extension](https://www.nuget.org/packages/CsabaDu.DynamicTestData.xUnit.v3)
+- 🔗 [xUnit.v3 Extension](https://www.nuget.org/packages/CsabaDu.DynamicTestData.xUnit.v3#versions-body-tab)
 
 🛠️ Practical examples demonstrating framework capabilities across different testing scenarios: 
 
