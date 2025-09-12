@@ -1,13 +1,284 @@
 [← 📖 Introduction](00-📖-Introduction) | [📐 Architecture →](02-📐-Architecture)
 
 ---
-🎯 Integrate **CsabaDu.DynamicTestData** into your test project in five simple steps:  
+**Integrate **CsabaDu.DynamicTestData** into your test project in five simple steps**:  
 
-1. ### 🚀 [Install the NuGet Package](01.01-🚀-Install-the-NuGet-Package)  
-2. ### 🚀 [Create a Dynamic Data Source Class](01.02-🚀-Create-a-Dynamic-Data-Source-Class)  
-3. ### 🚀 [Create Data Source Methods](01.03-🚀-Create-Data-Source-Methods)  
-4. ### 🚀 [Declare the Dynamic Data Source in Your Test Class](01.04-🚀-Declare-the-Dynamic-Data-Source-in-Your-Test-Class)  
-5. ### 🚀 [Prepare Test Methods & Run Tests](01.05-🚀-Prepare-Test-Methods-&-Run-Tests)  
+1. ### Install the NuGet Package
+
+Run this command in the **NuGet Package Manager Console**:
+
+```shell
+Install-Package CsabaDu.DynamicTestData
+```
+
+---
+  
+2. ### Create a Dynamic Data Source Class  
+
+For each test class, **define a corresponding data source class** by extending one of the following:  
+
+| Base Class | Purpose |
+|------------|---------|
+| `DynamicObjectArraySource` | Supports generating `IEnumerable<object?[]>` using `yield return` |
+| `DynamicObjectArrayRowSource` | Uses `IDataRowHolder<object?[], TTestData>` to manage rows |
+
+You need to declare a constructor in your extended data source class that accepts two parameters for default data strategy settings: `ArgsCode` and `PropsCode`.  
+
+---
+> 🛠️ It is recommended to use a primary constructor for this purpose, ensuring cleaner syntax and better integration with the data source logic.  
+
+---
+
+- **`DynamicObjectArray` class extension**  
+  _Quick and lightweight approach with minimal integration overhead._
+
+```csharp
+using CsabaDu.DynamicTestData.DynamicDataSources;
+using CsabaDu.DynamicTestData.Statics;
+
+public class MyTestDataRowSource(ArgsCode argsCode, PropsCode propsCode)
+  : DynamicObjectArrayRowSource(argsCode, propsCode)
+{
+    // Your data source methods here
+}
+```
+
+---
+
+- **`DynamicObjectArrayRow` class extension**  
+  _Designed for deeper integration and extended feature support._
+
+```csharp
+using CsabaDu.DynamicTestData.DynamicDataSources;
+using CsabaDu.DynamicTestData.Statics;
+
+public class MyTestDataSource(ArgsCode argsCode, PropsCode propsCode)
+  : DynamicObjectArraySource(argsCode, propsCode)
+{
+    // Your data source methods here
+}
+```
+
+---
+
+3. ### Create Data Source Methods  
+
+**Create `IEnumerable<object?[]>` returning type methods** in your data source classes to provide test data.  
+
+
+* #### Usage and Decision Flow:
+
+  - **Which concrete `ITestData` type should you use?**   
+  (Represent the expected outcome as a descriptive string when you use `TestData<...>` type.)   
+
+![CsabaDu_DynamicTestData_TestData_UsageAndDecisionFlow](https://raw.githubusercontent.com/CsabaDu/CsabaDu.DynamicTestData/refs/heads/master/_Images/CsabaDu_DynamicTestData_TestData_UsageAndDecisionFlow.svg)  
+
+---
+> 🛠️ The example variants below use the `ITestData` type **`TestDataReturns<int, string>`**, where the first generic type parameter (`int`) represents the expected return value. The subsequent parameters define the types of the actual test inputs - in these examples, that’s a single `string` argument.
+
+---
+
+* #### **Create & Add Rows**
+
+Within the `IEnumerable<object?[]>` returning type methods -  
+- declare variables for the test parameters,  
+- set them dynamically row by row, and  
+- create and add data -  
+  - using **`DynamicObjectArraySource`**:  
+    - Use inherited methods: `TestDataToParams`, `TestDataReturnsToParams`, `TestDataThrowsToParams`  
+    - Add rows with `yield return`
+  - using **`DynamicObjectArrayRowSource`**:  
+    - Use inherited methods: `Add`, `AddReturns`, `AddThrows`  
+
+---
+* #### **Row Structure**
+
+Each row must follow this sequence:
+  1. **`string definition`** - description of the test case scenario 
+  2. **`TResult expected`** - *non-nullable* expected result: 
+     - `string` for general cases ( `Add`, `TestDataToParams`) 
+     - `ValueType` for return-based tests (`AddReturns`, `TestDataReturnsToParams`) 
+     - `Exception` for throw-based tests (`AddThrows`, `TestDataThrowsToParams`)  
+  3. **Test parameters** - any type  
+     - Must include **1 to 9 parameters** per row,
+     - in **consistent order**  
+
+---
+
+* #### **Return Rows**
+
+When using **`DynamicObjectArraySource`**, after the last row added, return rows with **`GetRows(null)`**  
+
+---
+
+> 🛠️ To ensure **parameter order consistency** and enhance **readability**, it is recommended to define **local methods** within your data source methods.  
+
+---
+
+* #### **Example: `DynamicObjectArray` Data Source Method**  
+  _Quick and lightweight approach with minimal integration overhead._
+
+```csharp
+public IEnumerable<object?[]> MyDataSourceMethod()
+{
+    string? fooBar = null;
+    string definition = "'null' does nothing";
+    int expected = 0;
+    yield return testDataToParams();
+
+    fooBar = "foo";
+    definition = fooBar + " does something";
+    ++expected;
+    yield return testDataToParams();
+
+    fooBar = "bar";
+    definition = fooBar + " does something else";
+    expected = 42;
+    yield return testDataToParams();
+
+    // Local method to create a row in consistent format
+    void testDataToParams() => TestDataReturnsToParams(
+        definition,
+        expected,
+        fooBar);
+}
+```
+
+---
+
+* #### **Example: `DynamicObjectArrayRow` Data Source Method**  
+  _Designed for deeper integration and extended feature support._
+
+```csharp
+public IEnumerable<object?[]> MyDataSourceMethod()
+{
+    string? fooBar = null;
+    string definition = "'null' does nothing";
+    int expected = 0;
+    add();
+
+    fooBar = "foo";
+    definition = fooBar + " does something";
+    ++expected;
+    add();
+
+    fooBar = "bar";
+    definition = fooBar + " does something else";
+    expected = 42;
+    add();
+
+    return GetRows(null);
+
+    // Local method to add a row in consistent format
+    void add() => AddReturns(
+        definition,
+        expected,
+        fooBar);
+}
+```
+
+---
+
+4. ### Declare the Dynamic Data Source in Your Test Class  
+
+- **Create a test class**  
+- **Declare a static instance of your custom data source class**  
+- **Initialize** it with:
+  - **First parameter** (choose based on display name needs):  
+    - `ArgsCode.Instance` - for descriptive display names (without parameters)  
+    - `ArgsCode.Properties` - to include parameter values in display names
+  - **Second parameter** (considered just when using `ArgsCode.Properties`):  
+    - `PropsCode.Expected` - excludes test case name (recommended for simplicity)  
+    - `PropsCode.TestCaseName` - includes test case name as the first element, for descriptive display names with parameters   
+
+---
+> 🛠️ **Cleanup Requirement**  
+> When using `DynamicObjectArrayRowSource`, implement cleanup to reset the internal data holder between test runs:  
+> - **MSTest**: Use `[ClassCleanup]`  
+> - **NUnit**: Use `[OneTimeTearDown]`  
+> - **xUnit / xUnit.v3**: Implement `IDisposable` or `IAsyncLifetime`  
+>
+> In each case, call `ResetDataHolder()` on the data source instance to ensure a clean state.
+
+---
+
+```csharp
+using CsabaDu.DynamicTestData.DynamicDataSources;
+using CsabaDu.DynamicTestData.Statics;
+
+// Example MSTest test class
+[TestClass]
+public MyTestClass
+{
+    // Static instance of the data source with ArgsCode.Instance
+    private static MyTestDataRowSource DataSource
+        => new(ArgsCode.Instance, PropsCode.Expected);
+
+    // Cleanup method to reset the data holder
+    [ClassCleanup]
+    public static void Cleanup()
+    {
+        DataSource.ResetDataHolder();
+    }
+
+    // Test methods using the data source here
+}
+```
+
+---
+
+
+5. ### Prepare Test Methods & Run Tests  
+
+In the test class -  
+
+- **Expose test data** via static `IEnumerable<object?[]>` property or method  
+
+- **Apply the correct attribute** based on your test framework:  
+  | Framework | Attribute |  
+  |----------|-----------|  
+  | MSTest   | `[DynamicData]` |  
+  | NUnit    | `[TestCaseSource]` |  
+  | xUnit / xUnit.v3 | `[MemberData]` |  
+
+- **Write the test method** and define parameters in accordance with the data strategy:  
+  - **With `ArgsCode.Instance`**:
+    - Add a single strongly-typed `testData` parameter of type `ITestData`
+    - Access values via properties like `Expected`, `Arg1`, `Arg2`, etc.  
+  - **With `ArgsCode.Properties`**:
+    - Add individual parameters in the same order as defined
+    - Access them directly by name  
+
+- **Run test.**
+
+---
+
+```csharp
+// Example test data source member for the test method
+private static IEnumerable<object?[]> MyDataSourceProperty
+    => DataSource.MyDataSourceMethod();
+
+// Example test method with ArgsCode.Instance
+[TestMethod, DynamicData(nameof(MyDataSourceProperty))]
+public void MyClassTest_DoSomething_returns_Expected(TestDataReturns<int, string> testData)
+{
+    // Arrange
+    var sut = new MyClass();
+    var fooBar = testData.Arg1;
+
+    // Act
+    var actual = sut.DoSomething(fooBar);
+
+    // Assert
+    Assert.AreEqual(testData.Expected, actual);
+}
+
+// == VisualStudio Test Explorer will display the test names as: ==
+
+// MyClassTest_DoSomething_returns_Expected('null' does nothing => returns 0)
+// MyClassTest_DoSomething_returns_Expected(foo does something => returns 1)
+// MyClassTest_DoSomething_returns_Expected(bar does something else => returns 42)
+```
 
 ---
 
