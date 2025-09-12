@@ -282,7 +282,9 @@ public void MyClassTest_DoSomething_returns_Expected(TestDataReturns<int, string
 
 ---
 
-* #### 🔗 **Explore examples** in the [Usage](Usage) and [Advanced Usage](Advanced-Usage) sections, or dive into the [Sample Code Library](https://github.com/CsabaDu/CsabaDu.DynamicTestData.SampleCodes) for test framework specific implementations.
+* #### 🔗 **Explore Examples**
+
+Explore examples in the [Usage](Usage) and [Advanced Usage](Advanced-Usage) sections, or dive into the [Sample Code Library](https://github.com/CsabaDu/CsabaDu.DynamicTestData.SampleCodes) for test framework specific implementations.
 
 Happy Testing and Good Luck!
 
