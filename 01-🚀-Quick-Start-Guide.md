@@ -29,7 +29,7 @@ You need to declare a constructor in your extended data source class that accept
 
 ---
 
-- **`DynamicObjectArray` class extension**  
+* #### **`DynamicObjectArray` class extension**  
   _Quick and lightweight approach with minimal integration overhead._
 
 ```csharp
@@ -45,7 +45,7 @@ public class MyTestDataRowSource(ArgsCode argsCode, PropsCode propsCode)
 
 ---
 
-- **`DynamicObjectArrayRow` class extension**  
+* #### **`DynamicObjectArrayRow` class extension**  
   _Designed for deeper integration and extended feature support._
 
 ```csharp
