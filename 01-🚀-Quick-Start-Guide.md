@@ -65,20 +65,6 @@ public class MyTestDataSource(ArgsCode argsCode, PropsCode propsCode)
 
 **Create `IEnumerable<object?[]>` returning type methods** in your data source classes to provide test data.  
 
-
-* #### Usage and Decision Flow:
-
-  - **Which concrete `ITestData` type should you use?**   
-
-![CsabaDu_DynamicTestData_TestData_UsageAndDecisionFlow](https://raw.githubusercontent.com/CsabaDu/CsabaDu.DynamicTestData/refs/heads/master/_Images/CsabaDu_DynamicTestData_TestData_UsageAndDecisionFlow.svg)  
-
----
-
-> 🛠️ The example variants below use the **`TestDataReturns<int, string>`** type, where the first generic type parameter (`int`) represents the expected return value. The subsequent parameters define the types of the actual test inputs - in these examples, that’s a single `string` argument.
->
-> (Represent the expected outcome as a descriptive string when you use `TestData<...>` type.)   
----
-
 * #### **Create & Add Rows**
 
 Within the `IEnumerable<object?[]>` returning type methods -  
@@ -92,6 +78,21 @@ Within the `IEnumerable<object?[]>` returning type methods -
     - Use inherited methods: `Add`, `AddReturns`, `AddThrows`  
 
 ---
+
+* #### **Usage and Decision Flow**
+
+  - **Which concrete `ITestData` type should you use?**   
+
+![CsabaDu_DynamicTestData_TestData_UsageAndDecisionFlow](https://raw.githubusercontent.com/CsabaDu/CsabaDu.DynamicTestData/refs/heads/master/_Images/CsabaDu_DynamicTestData_TestData_UsageAndDecisionFlow.svg)  
+
+---
+
+> 🛠️ The example variants below use the **`TestDataReturns<int, string>`** type, where the first generic type parameter (`int`) represents the expected return value. The subsequent parameters define the types of the actual test inputs - in these examples, that’s a single `string` argument.
+>
+> (Represent the expected outcome as a descriptive string when you use `TestData<...>` type.)   
+
+---
+
 * #### **Row Structure**
 
 Each row must follow this sequence:
@@ -117,7 +118,6 @@ When using **`DynamicObjectArraySource`**, after the last row added, return rows
 ---
 
 * #### **Example: `DynamicObjectArray` Data Source Method**  
-  _Quick and lightweight approach with minimal integration overhead._
 
 ```csharp
 public IEnumerable<object?[]> MyDataSourceMethod()
@@ -148,7 +148,6 @@ public IEnumerable<object?[]> MyDataSourceMethod()
 ---
 
 * #### **Example: `DynamicObjectArrayRow` Data Source Method**  
-  _Designed for deeper integration and extended feature support._
 
 ```csharp
 public IEnumerable<object?[]> MyDataSourceMethod()
