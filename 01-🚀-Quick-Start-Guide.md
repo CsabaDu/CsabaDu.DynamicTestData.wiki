@@ -29,7 +29,7 @@ You need to declare a constructor in your extended data source class that accept
 
 ---
 
-* #### **`DynamicObjectArray` class extension**  
+#### A) **`DynamicObjectArray` class extension**  
   _Quick and lightweight approach with minimal integration overhead._
 
 ```csharp
@@ -45,7 +45,7 @@ public class MyTestDataRowSource(ArgsCode argsCode, PropsCode propsCode)
 
 ---
 
-* #### **`DynamicObjectArrayRow` class extension**  
+#### B) **`DynamicObjectArrayRow` class extension**  
   _Designed for deeper integration and extended feature support._
 
 ```csharp
@@ -117,7 +117,7 @@ When using **`DynamicObjectArraySource`**, after the last row added, return rows
 
 ---
 
-* #### **Example: `DynamicObjectArray` Data Source Method**  
+#### A) **Example: `DynamicObjectArray` Data Source Method**  
 
 ```csharp
 public IEnumerable<object?[]> MyDataSourceMethod()
@@ -147,7 +147,7 @@ public IEnumerable<object?[]> MyDataSourceMethod()
 
 ---
 
-* #### **Example: `DynamicObjectArrayRow` Data Source Method**  
+#### B) **Example: `DynamicObjectArrayRow` Data Source Method**  
 
 ```csharp
 public IEnumerable<object?[]> MyDataSourceMethod()
