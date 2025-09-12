@@ -74,10 +74,9 @@ public class MyTestDataSource(ArgsCode argsCode, PropsCode propsCode)
 
 ---
 
-> 🛠️ Represent the expected outcome as a descriptive string when you use `TestData<...>` type.   
->
 > 🛠️ The example variants below use the **`TestDataReturns<int, string>`** type, where the first generic type parameter (`int`) represents the expected return value. The subsequent parameters define the types of the actual test inputs - in these examples, that’s a single `string` argument.
-
+>
+> (Represent the expected outcome as a descriptive string when you use `TestData<...>` type.)   
 ---
 
 * #### **Create & Add Rows**
