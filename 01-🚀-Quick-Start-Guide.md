@@ -69,12 +69,14 @@ public class MyTestDataSource(ArgsCode argsCode, PropsCode propsCode)
 * #### Usage and Decision Flow:
 
   - **Which concrete `ITestData` type should you use?**   
-  (Represent the expected outcome as a descriptive string when you use `TestData<...>` type.)   
 
 ![CsabaDu_DynamicTestData_TestData_UsageAndDecisionFlow](https://raw.githubusercontent.com/CsabaDu/CsabaDu.DynamicTestData/refs/heads/master/_Images/CsabaDu_DynamicTestData_TestData_UsageAndDecisionFlow.svg)  
 
 ---
-> 🛠️ The example variants below use the `ITestData` type **`TestDataReturns<int, string>`**, where the first generic type parameter (`int`) represents the expected return value. The subsequent parameters define the types of the actual test inputs - in these examples, that’s a single `string` argument.
+
+> 🛠️ Represent the expected outcome as a descriptive string when you use `TestData<...>` type.   
+>
+> 🛠️ The example variants below use the **`TestDataReturns<int, string>`** type, where the first generic type parameter (`int`) represents the expected return value. The subsequent parameters define the types of the actual test inputs - in these examples, that’s a single `string` argument.
 
 ---
 
