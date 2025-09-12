@@ -79,14 +79,6 @@ Within the `IEnumerable<object?[]>` returning type methods -
 
 ---
 
-* #### **Usage and Decision Flow**
-
-  - **Which concrete `ITestData` type should you use?**   
-
-![CsabaDu_DynamicTestData_TestData_UsageAndDecisionFlow](https://raw.githubusercontent.com/CsabaDu/CsabaDu.DynamicTestData/refs/heads/master/_Images/CsabaDu_DynamicTestData_TestData_UsageAndDecisionFlow.svg)  
-
----
-
 > 🛠️ The example variants below use the **`TestDataReturns<int, string>`** type, where the first generic type parameter (`int`) represents the expected return value. The subsequent parameters define the types of the actual test inputs - in these examples, that’s a single `string` argument.
 >
 > (Represent the expected outcome as a descriptive string when you use a general-purpose `TestData<...>` type.)   
@@ -104,6 +96,14 @@ Each row must follow this sequence:
   3. **Test parameters** - any type  
      - Must include **1 to 9 parameters** per row,
      - in **consistent order**  
+
+---
+
+* #### **Usage and Decision Flow**
+
+  - **Which concrete `ITestData` type should you use?**   
+
+![CsabaDu_DynamicTestData_TestData_UsageAndDecisionFlow](https://raw.githubusercontent.com/CsabaDu/CsabaDu.DynamicTestData/refs/heads/master/_Images/CsabaDu_DynamicTestData_TestData_UsageAndDecisionFlow.svg)  
 
 ---
 
