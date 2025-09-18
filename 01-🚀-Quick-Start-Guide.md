@@ -3,7 +3,7 @@
 ---
 **Integrate **CsabaDu.DynamicTestData** into your test project in five simple steps**:  
 
-1. ### Install the NuGet Package
+### 1. Install the NuGet Package
 
 Run this command in the **NuGet Package Manager Console**:
 
@@ -13,7 +13,7 @@ Install-Package CsabaDu.DynamicTestData
 
 ---
   
-2. ### Create a Dynamic Data Source Class  
+### 2. Create a Dynamic Data Source Class  
 
 For each test class, **define a corresponding data source class** by extending one of the following:  
 
@@ -61,7 +61,7 @@ public class MyTestDataSource(ArgsCode argsCode, PropsCode propsCode)
 
 ---
 
-3. ### Create Data Source Methods  
+### 3. Create Data Source Methods  
 
 **Create `IEnumerable<object?[]>` returning type methods** in your data source classes to provide test data.  
 
@@ -181,7 +181,7 @@ public IEnumerable<object?[]> MyDataSourceMethod()
 
 ---
 
-4. ### Declare the Dynamic Data Source in Your Test Class  
+### 4. Declare the Dynamic Data Source in Your Test Class  
 
 - **Create a test class**  
 - **Declare a static instance of your custom data source class**  
@@ -230,7 +230,7 @@ public MyTestClass
 ---
 
 
-5. ### Prepare Test Methods & Run Tests  
+### 5. Prepare Test Methods & Run Tests  
 
 In the test class -  
 
