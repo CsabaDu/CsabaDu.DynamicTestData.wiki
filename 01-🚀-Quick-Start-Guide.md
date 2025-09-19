@@ -265,7 +265,7 @@ private static IEnumerable<object?[]> MyDataSourceProperty
 
 // Example test method with ArgsCode.Instance
 [TestMethod, DynamicData(nameof(MyDataSourceProperty))]
-public void MyClassTest_DoSomething_returns_Expected(int expected, string fooBoar)
+public void MyClassTest_Properties_DoSomething_returns_Expected(int expected, string fooBoar)
 {
     // Arrange
     var sut = new MyClass();
@@ -282,7 +282,7 @@ private static IEnumerable<object?[]> MyDataRowSourceProperty
     => DataRowSource.MyDataRowSourceMethod();
 
 // Example test method with ArgsCode.Instance
-[TestMethod, DynamicData(nameof(MyDataSourceProperty))]
+[TestMethod, DynamicData(nameof(MyDataRowSourceProperty))]
 public void MyClassTest_DoSomething_returns_Expected(TestDataReturns<int, string> testData)
 {
     // Arrange
