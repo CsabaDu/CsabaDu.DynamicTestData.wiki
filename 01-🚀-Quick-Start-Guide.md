@@ -259,11 +259,11 @@ In the test class -
 ---
 
 ```csharp
-// Example test data source member for the test method with 'ArgsCode.Properties'
+// Example test data source member for the test method
 private static IEnumerable<object?[]> MyDataSourceProperty
     => DataSource.MyDataSourceMethod();
 
-// Example test method with ArgsCode.Instance
+// Example test method with 'ArgsCode.Instance'
 [TestMethod, DynamicData(nameof(MyDataSourceProperty))]
 public void MyClassTest_Properties_DoSomething_returns_Expected(int expected, string fooBoar)
 {
@@ -277,11 +277,11 @@ public void MyClassTest_Properties_DoSomething_returns_Expected(int expected, st
     Assert.AreEqual(expected, actual);
 }
 
-// Example test data row source member for the test method with 'ArgsCode.Instance'
+// Example test data row source member for the test method
 private static IEnumerable<object?[]> MyDataRowSourceProperty
     => DataRowSource.MyDataRowSourceMethod();
 
-// Example test method with ArgsCode.Instance
+// Example test method with 'ArgsCode.Instance'
 [TestMethod, DynamicData(nameof(MyDataRowSourceProperty))]
 public void MyClassTest_DoSomething_returns_Expected(TestDataReturns<int, string> testData)
 {
