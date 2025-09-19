@@ -19,25 +19,25 @@ For each test class, **define a corresponding data source class** by extending o
 
 | Base Class | Purpose |
 |------------|---------|
-| `DynamicObjectArraySource` | Supports generating `IEnumerable<object?[]>` using `yield return` |
-| `DynamicObjectArrayRowSource` | Uses `IDataRowHolder<object?[], TTestData>` to manage rows |
+| `DynamicExpectedObjectArraySource` | Supports generating `IEnumerable<object?[]>` using `yield return` |
+| `DynamicExpectedObjectArrayRowSource` | Uses `IDataRowHolder<object?[], TTestData>` to manage rows |
 
-You need to declare a constructor in your extended data source class that accepts two parameters for default data strategy settings: `ArgsCode` and `PropsCode`.  
+You need to declare a constructor in your extended data source class that accepts an `ArgsCode` parameter for default data strategy settings.  
 
 ---
 > 🛠️ It is recommended to use a primary constructor for this purpose, ensuring cleaner syntax and better integration with the data source logic.  
 
 ---
 
-#### A) **`DynamicObjectArray` class extension**  
+#### A) **`DynamicExpectedObjectArraySource` class extension**  
   _Quick and lightweight approach with minimal integration overhead._
 
 ```csharp
 using CsabaDu.DynamicTestData.DynamicDataSources;
 using CsabaDu.DynamicTestData.Statics;
 
-public class MyTestDataRowSource(ArgsCode argsCode, PropsCode propsCode)
-  : DynamicObjectArrayRowSource(argsCode, propsCode)
+public class MyDataSource(ArgsCode argsCode)
+  : DynamicExpectedObjectArraySource(argsCode)
 {
     // Your data source methods here
 }
@@ -45,15 +45,15 @@ public class MyTestDataRowSource(ArgsCode argsCode, PropsCode propsCode)
 
 ---
 
-#### B) **`DynamicObjectArrayRow` class extension**  
+#### B) **`DynamicExpectedObjectArrayRowSource` class extension**  
   _Designed for deeper integration and extended feature support._
 
 ```csharp
 using CsabaDu.DynamicTestData.DynamicDataSources;
 using CsabaDu.DynamicTestData.Statics;
 
-public class MyTestDataSource(ArgsCode argsCode, PropsCode propsCode)
-  : DynamicObjectArraySource(argsCode, propsCode)
+public class MyDataRowSource(ArgsCode argsCode)
+  : DynamicExpectedObjectArrayRowSource(argsCode)
 {
     // Your data source methods here
 }
@@ -84,10 +84,10 @@ Within the `IEnumerable<object?[]>` returning type methods -
 - declare variables for the test parameters,  
 - set them dynamically row by row, and  
 - create and add data -  
-  - using **`DynamicObjectArraySource`**:  
+  - using **`DynamicExpectedObjectArraySource`**:  
     - Use inherited methods: `TestDataToParams`, `TestDataReturnsToParams`, `TestDataThrowsToParams`  
     - Add rows with `yield return`
-  - using **`DynamicObjectArrayRowSource`**:  
+  - using **`DynamicExpectedObjectArrayRowSource`**:  
     - Use inherited methods: `Add`, `AddReturns`, `AddThrows`  
 
 ---
@@ -111,7 +111,7 @@ Each row must follow this sequence:
 
 * #### **Return Rows**
 
-When using **`DynamicObjectArraySource`**, after the last row added, return rows with **`GetRows(null)`**  
+When using **`DynamicExpectedObjectArrayRowSource`**, after the last row added, return rows with **`GetRows(null)`**  
 
 ---
 
@@ -119,7 +119,7 @@ When using **`DynamicObjectArraySource`**, after the last row added, return rows
 
 ---
 
-#### A) **Example: `DynamicObjectArray` Data Source Method**  
+#### A) **Example: `MyDataSource` Class Data Source Method**  
 
 ```csharp
 public IEnumerable<object?[]> MyDataSourceMethod()
@@ -149,10 +149,10 @@ public IEnumerable<object?[]> MyDataSourceMethod()
 
 ---
 
-#### B) **Example: `DynamicObjectArrayRow` Data Source Method**  
+#### B) **Example: `MyDataRowSource` Class Data Source Method**  
 
 ```csharp
-public IEnumerable<object?[]> MyDataSourceMethod()
+public IEnumerable<object?[]> MyDataRowSourceMethod()
 {
     string? fooBar = null;
     string definition = "'null' does nothing";
@@ -185,14 +185,14 @@ public IEnumerable<object?[]> MyDataSourceMethod()
 
 - **Create a test class**  
 - **Declare a static instance of your custom data source class**  
-- **Initialize** it with:
-  - **First parameter** (choose based on display name needs):  
-    - `ArgsCode.Instance` - for descriptive display names (without parameters)  
-    - `ArgsCode.Properties` - to include parameter values in display names
-  - **Second parameter** (considered just when using `ArgsCode.Properties`):  
-    - `PropsCode.Expected` - excludes test case name (recommended for simplicity)  
-    - `PropsCode.TestCaseName` - includes test case name as the first element, for descriptive display names with parameters   
-
+- **Initialize** it with one of the following `ArgsCode` options, depending on how you want your test method to receive parameters and how display names should appear:
+  - **`ArgsCode.Instance`**
+    - The test method will receive a single, strongly-typed `TTestData` instance as its parameter.
+    - The actual test arguments (e.g., inputs and expected results) are exposed as properties of this instance.
+    - This enables rich, descriptive display names based on the `TestCaseName` property of the `TTestData` record, which is surfaced via the overridden `ToString()`.
+  - **`ArgsCode.Properties`**
+    - The test method will receive multiple parameters directly, corresponding to the properties of the `TTestData` record.
+    - This uses default display name formatting based on parameter values.
 ---
 > 🛠️ **Cleanup Requirement**  
 > When using `DynamicObjectArrayRowSource`, implement cleanup to reset the internal data holder between test runs:  
@@ -212,15 +212,18 @@ using CsabaDu.DynamicTestData.Statics;
 [TestClass]
 public MyTestClass
 {
-    // Static instance of the data source with ArgsCode.Instance
-    private static MyTestDataRowSource DataSource
-        => new(ArgsCode.Instance, PropsCode.Expected);
+    // Static instances of the data sources
+    private static MyDataSource DataSource
+        => new(ArgsCode.Properties);
 
-    // Cleanup method to reset the data holder
+    private static MyDataRowSource DataRowSource
+        => new(ArgsCode.Instance);
+
+    // Cleanup method to reset the data row holder
     [ClassCleanup]
     public static void Cleanup()
     {
-        DataSource.ResetDataHolder();
+        DataRowSource.ResetDataHolder();
     }
 
     // Test methods using the data source here
@@ -256,9 +259,27 @@ In the test class -
 ---
 
 ```csharp
-// Example test data source member for the test method
+// Example test data source member for the test method with 'ArgsCode.Properties'
 private static IEnumerable<object?[]> MyDataSourceProperty
     => DataSource.MyDataSourceMethod();
+
+// Example test method with ArgsCode.Instance
+[TestMethod, DynamicData(nameof(MyDataSourceProperty))]
+public void MyClassTest_DoSomething_returns_Expected(int expected, string fooBoar)
+{
+    // Arrange
+    var sut = new MyClass();
+
+    // Act
+    var actual = sut.DoSomething(fooBar);
+
+    // Assert
+    Assert.AreEqual(expected, actual);
+}
+
+// Example test data row source member for the test method with 'ArgsCode.Instance'
+private static IEnumerable<object?[]> MyDataRowSourceProperty
+    => DataRowSource.MyDataRowSourceMethod();
 
 // Example test method with ArgsCode.Instance
 [TestMethod, DynamicData(nameof(MyDataSourceProperty))]
