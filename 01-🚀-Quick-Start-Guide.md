@@ -263,7 +263,7 @@ In the test class -
 private static IEnumerable<object?[]> MyDataSourceProperty
     => DataSource.MyDataSourceMethod();
 
-// Example test method with 'ArgsCode.Instance'
+// Example test method with 'ArgsCode.Properties'
 [TestMethod, DynamicData(nameof(MyDataSourceProperty))]
 public void MyClassTest_Properties_DoSomething_returns_Expected(int expected, string fooBoar)
 {
