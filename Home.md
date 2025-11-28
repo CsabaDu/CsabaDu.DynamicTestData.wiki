@@ -10,7 +10,7 @@
 ---
 ## **Index**
 
-### [**Introduction**](00-📖-Introduction)
+### 🚀  [**Introduction**](00-📖-Introduction)
 ### [**Quick Start Guide**](01-🚀-Quick-Start-Guide)  
 ### [**Architecture**](02-📐-Architecture)  
 ### [**Types**](03-🔍-Types)
